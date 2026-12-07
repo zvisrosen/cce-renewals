@@ -85,7 +85,22 @@ marked in `notes` and listed as medium-priority rechecks.
 A vision model (Qwen3-VL 8B) was also tested on the page images but not used: it
 too often took values from the neighbouring line.
 
-## 5. What to expect
+## 5. Book renewals from Stanford
+
+`tools/pipeline/merge_stanford.py` adds the 1950–77 book renewals from
+Stanford's Copyright Renewal Database (133,617 R numbers in the 2017 file;
+its 112,831 RE numbers are already in the Copyright Office data). 129,487 were
+new and were added as they are, with Stanford's claimant text parsed into
+names and codes the same way as ours. The rest were already here and are
+handled as described in [catalog-third-series.md](catalog-third-series.md).
+Stanford rows have no page link, since they come from a transcription rather
+than a page image.
+
+The same step strips the catalog's section heading ("RENEWAL REGISTRATIONS …
+are interfiled.") from 330 titles where the parser had attached it to the first
+entry on a page.
+
+## 6. What to expect
 
 * **Renewal numbers** are the most reliable field: every one was read by at
   least two OCR families or checked against the sequence.

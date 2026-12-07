@@ -8,6 +8,12 @@ combined volumes. Each row is one renewal (one R number), parsed into its
 renewal date, original registration number and date, title, credits and
 claimants, with a link back to the page image it came from.
 
+Book renewals for 1950–1977 (Part 1 of the catalog) are merged in from
+[Stanford's Copyright Renewal Database](https://exhibits.stanford.edu/copyrightrenewals),
+which Stanford makes available for reuse. Those rows have `source` = "Stanford
+Copyright Renewal Database" and no page link; everything else was transcribed
+for this project.
+
 Renewals from 1978 on are in the Copyright Office's own online records. The
 [linking guide](docs/linking-copyright-office-data.md) explains how to join this
 data to them, and `tools/cce_co_renewals.py` converts the Office's bulk renewal
@@ -30,8 +36,7 @@ are the authoritative source for whether a work was registered or renewed.
 not renewed or that a work is in the public domain.** A renewal may be missing
 because of transcription errors, because it was listed under a different title,
 name or class, or because it appears in a part of the *Catalog* not covered
-here, such as the renewals of books and of contributions to periodicals listed
-in Part 1. Equally, a renewal listed here does not establish that the renewal
+here. Equally, a renewal listed here does not establish that the renewal
 was valid or timely, that the work was protected, or who owns the copyright
 today.
 
@@ -45,8 +50,8 @@ the Copyright Office to search its records (see Copyright Office Circular 22,
 
 | | |
 |---|---|
-| Renewals | 491,480 distinct renewal numbers |
-| Fully parsed | 472,286 (96.1%): renewal date, registration number, copyright date and claimant all present |
+| Renewals | 620,967 distinct renewal numbers: 491,480 transcribed here, 129,487 book renewals from Stanford |
+| Fully parsed (transcribed here) | 472,286 (96.1%): renewal date, registration number, copyright date and claimant all present |
 | Partly parsed | 17,185 |
 | Number only | 1,873 (the renewal number is known but its entry text is not) |
 | Cross-references | 136 |
@@ -103,7 +108,10 @@ to the page image:
 | Suspect renewal number | 15 | high |
 | Fields filled by a local language model (checked, but not seen by a person) | 9,258 | medium |
 | Dates outside the 28-year pattern (often genuine) | 4,290 | medium |
+| Our reading and Stanford's differ (renewals in both) | 2,481 | medium |
+| Stanford record with a suspect renewal number (a series whose numbers belong to other works) | 785 | medium |
 | Periodical/series title or owner carried over from a heading above | 60,883 | low |
+| Stanford record incomplete or outside the 28-year pattern | 2,597 | low |
 
 The file is sorted high → low. Carried-over headings are usually right, but
 where the heading itself was not read the issue line inherits the previous
@@ -115,7 +123,9 @@ on them for a particular title.
 The page images are the copies of the *Catalog of Copyright Entries* digitized
 by the Internet Archive, HathiTrust and Google, mostly through the University
 of Pennsylvania's Online Books Page listing. The catalog is a work of the United
-States government.
+States government. Book renewals 1950–77 are from Stanford University
+Libraries' Copyright Renewal Database (data file of April 27, 2017), itself
+built on Project Gutenberg's transcriptions of Part 1.
 
 ## Status and contributions
 

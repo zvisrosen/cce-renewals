@@ -16,7 +16,7 @@ One row per renewal number, in the file for the catalog year it was printed in.
 | `label_no` | Label number for commercial labels registered as "Label 32038" rather than by a K/KK number. |
 | `class_1909` | First letter of the registration prefix: the 1909 Act class (A books … N sound recordings). |
 | `class` | Class of work: `music`, `periodicals`, `film`, `drama`, `maps`, `art`, `prints`, `books`, `lectures`, `sound_recordings`. Taken from the registration prefix where there is one, otherwise from the catalog part. |
-| `catalog_volume` | The catalog part the renewal is printed in (may differ from `class`: a song published in a periodical is printed in the music section with a B registration). |
+| `catalog_volume` | The catalog part the renewal is printed in (`books (Part 1)` for Stanford rows) (may differ from `class`: a song published in a periodical is printed in the music section with a B registration). |
 | `title` | Title of the work, or for a periodical/series item, its issue or episode designation (`v.19, no.3, May42`). |
 | `heading` | Periodical or series title, or author/firm heading, the item is listed under. |
 | `statement` | Credits and notes printed after the title (`w Mort Dixon, m Harry Woods.`, `NM: arr.`). |
@@ -25,7 +25,7 @@ One row per renewal number, in the file for the catalog year it was printed in.
 | `claimant_text` | The full claimant text as printed. |
 | `cross_refs` | Cross-references printed just above the entry (`X. SEE Y.`). |
 | `catalog_year`, `catalog_half` | The catalog issue: year and `JanJun`, `JulDec`, `Year`, or a 1978 quarter. |
-| `source` | The scanned volume (see `data/sources.csv`). |
+| `source` | The scanned volume (see `data/sources.csv`), or `Stanford Copyright Renewal Database` for book renewals merged from Stanford's file. |
 | `printed_page` | Page number printed on the catalog page, where it could be read. |
 | `link` | Link to the page image (Internet Archive, HathiTrust or the Online Books Page PDF). |
 | `entry_id` | The entry in `data/entries/` the renewal was parsed from. |

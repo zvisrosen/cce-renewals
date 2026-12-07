@@ -39,10 +39,21 @@ appear as follows:
 begins, and where the scan came from (Internet Archive, HathiTrust or Google
 Books, mostly through the Online Books Page).
 
-This dataset covers every class except books, which Project Gutenberg
-transcribed for 1950–1977 and Stanford's Copyright Renewal Database covers. The
-book renewals printed in the 1947–50 Part 14A volumes are included here, since
-they share those volumes with the other classes.
+This project transcribed every class except books. Book renewals for 1950–1977
+(Part 1) were transcribed by Project Gutenberg and are in Stanford's Copyright
+Renewal Database; they are merged into this dataset from Stanford's data file,
+marked with their source. The book renewals printed in the 1947–50 Part 14A
+volumes were transcribed here, since they share those volumes with the other
+classes.
+
+Where a renewal number is in both (mostly 1950, and books listed in the class
+parts), our reading is kept and Stanford's is recorded in `notes`; 1,612 agree
+on the registration number and 2,481 do not, and the disagreements are in
+`rechecks.csv`. The disagreements go both ways. One case is systematic: about
+2,250 "Superman (In New York post …)" strip renewals of 1974 carry renewal
+numbers in Stanford's file that mostly belong to other works in the music,
+periodicals and drama sections; these and two similar serialized-story series
+are flagged as suspect.
 
 ## How a renewal section is arranged
 
