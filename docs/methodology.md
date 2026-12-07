@@ -1,0 +1,100 @@
+# How the data was made
+
+## 1. Page images
+
+The renewal sections were located in each volume of the Third Series (see
+`data/sources.csv`) and taken from the Internet Archive scans where possible,
+otherwise from the Online Books Page's PDF excerpts, HathiTrust or Google Books.
+About 13,700 pages were transcribed.
+
+## 2. OCR
+
+Each page was split into its columns and read separately by several OCR models,
+run locally on one consumer GPU (`tools/cce_transcribe.py`):
+
+| Reading | Model | Pages |
+|---|---|---|
+| Primary | LightOnOCR (0.8B) | all |
+| Second | GLM-OCR | all |
+| Third | the scan's own text layer, or archive.org's OCR (`tools/cce_ia_ocr.py`) | where available |
+| Re-reads | LightOnOCR 4B; MinerU2.5 (1.2B); PaddleOCR PP-OCRv5 | about 3,300 problem pages |
+| Image reads | Claude Sonnet, reading page images directly | 125 of the worst pages |
+
+The readings were aligned token by token (renewal numbers, registration numbers
+and dates) and voted on by model *family*, so that two sizes of the same model
+count as one vote (`tools/cce_compare.py`). Disagreements were then settled
+where possible by:
+
+* the sequence of renewal numbers against their renewal dates (numbers were
+  assigned in date order across all classes);
+* the sequence of registration numbers against copyright dates within each
+  registration series;
+* the running heads of the 1973+ volumes, which give each page's range of
+  renewal numbers;
+* the page images, for the 125 pages with the most open questions.
+
+What could not be settled is listed in `data/rechecks.csv` as "OCR
+disagreement" (1,329 values).
+
+On a benchmark of 38 pages with 1,322 known renewal numbers, the primary model
+alone missed 3 and misread 8; voting across three model families left no
+silent errors, only values flagged for checking.
+
+## 3. Parsing entries into fields
+
+`tools/parse_entries.py` applies the conventions in [entry-format.md](entry-format.md):
+it finds each renewal number, decides whether the entry uses the early
+(R-number first) or later (date-then-R-number) layout, and takes the © date,
+registration number, claimant and description that belong to it. It also:
+
+* rejoins entries split across a column or page break;
+* pairs ranges of renewal numbers with lists of © dates and registration numbers;
+* carries a periodical's or series' title and owner down to the issue lines
+  under it (marked in `notes`; this can pick up the wrong heading where the
+  heading was not read, so these rows are listed as low-priority rechecks);
+* uses the resolved values from step 2 where the OCR text differs, except that a
+  printed date that fits the 28-year pattern is kept over a resolved one that
+  does not.
+
+Where the first reading of a page was incomplete, the same parser was run on the
+MinerU and PaddleOCR readings of that page and their fields used instead
+(about 8,600 renewals). On about 110 periodicals pages the first model had read
+issue tables as two separate columns and dropped the issue lines; these were
+filled from the MinerU reading.
+
+## 4. Filling gaps with a local language model
+
+The 23,377 renewals still incomplete after step 3 were given to a local
+language model (Qwen3 14B, run in Ollama; `tools/cce_local_parse.py`), with the
+entry text, neighbouring text and the MinerU reading of the page. Its answers
+were accepted only where the rule parser had left a field empty, and only if:
+
+* the registration number is the last one printed before that renewal number in
+  the text;
+* the © date appears in the same stretch of text;
+* the renewal date is printed next to the renewal number;
+* the dates fit the catalog year and the 28-year pattern;
+* the renewal is not inside a printed range of renewal numbers (where the model
+  tended to take the first date in the list);
+* the registration number is not a misread renewal number.
+
+On a 150-renewal benchmark, values that passed these checks were wrong about
+1 time in 125. 9,258 renewals have at least one field filled this way; they are
+marked in `notes` and listed as medium-priority rechecks.
+
+A vision model (Qwen3-VL 8B) was also tested on the page images but not used: it
+too often took values from the neighbouring line.
+
+## 5. What to expect
+
+* **Renewal numbers** are the most reliable field: every one was read by at
+  least two OCR families or checked against the sequence.
+* **Registration numbers** most often confuse EP/EF and 1/l/I; where readings
+  disagreed the majority value is used.
+* **Titles** are as printed, with OCR errors in unusual words and diacritics.
+* **Claimant names** from the rule parser are as printed; those filled by the
+  local model are noisier.
+* **Periodical headings** carried down to issue lines should be treated as
+  likely, not certain.
+* **Coverage** against the printed totals is discussed in
+  [catalog-third-series.md](catalog-third-series.md#the-printed-totals).

@@ -1,0 +1,100 @@
+# Copyright renewals in the Catalog of Copyright Entries, 1947–1977
+
+Structured data for every renewal registration printed in the renewal sections
+of the *Catalog of Copyright Entries*, Third Series (1947–1977), for all classes
+of work: music, periodicals, motion pictures, drama, maps, works of art,
+commercial prints and labels, and the books and other works in the 1947–50
+combined volumes. Each row is one renewal (one R number), parsed into its
+renewal date, original registration number and date, title, credits and
+claimants, with a link back to the page image it came from.
+
+Renewals from 1978 on are in the Copyright Office's own online records. The
+[linking guide](docs/linking-copyright-office-data.md) explains how to join this
+data to them, and `tools/cce_co_renewals.py` converts the Office's bulk renewal
+file into the same keys.
+
+## At a glance
+
+| | |
+|---|---|
+| Renewals | 491,480 distinct renewal numbers |
+| Fully parsed | 472,286 (96.1%): renewal date, registration number, copyright date and claimant all present |
+| Partly parsed | 17,185 |
+| Number only | 1,873 (the renewal number is known but its entry text is not) |
+| Cross-references | 136 |
+| Catalog volumes used | 32 years, 13 classes of renewal section (see `data/sources.csv`) |
+
+Renewals counted against the totals the Copyright Office printed in each volume:
+
+| Class | Printed totals | Renewals found | |
+|---|---|---|---|
+| Music | 307,441 | 304,339 | 99.0% |
+| Motion pictures | 27,182 | 27,378 | 100.7% |
+| Drama | 21,092 | 21,058 | 99.8% |
+| Maps | 9,827 | 9,745 | 99.2% |
+| Works of art | 9,629 | 9,921 | 103.0% |
+| Commercial prints | 2,103 | 1,974 | 93.9% |
+| Periodicals | 107,325 | 95,769 | 89.2% |
+
+The printed totals are not exact entry counts, and the periodicals shortfall is
+concentrated in 1951–60. For 1955–60, re-reading every renewal page with a
+second OCR model found exactly the same renewals, so the gap is in what the
+printed totals count, not in the pages. See [Coverage](docs/catalog-third-series.md#the-printed-totals)
+for what is known about the gap.
+
+## What's here
+
+```
+data/
+  renewals/1947.csv … 1978.csv   one row per renewal, by catalog year
+  claimants.csv                  one row per claimant name
+  rechecks.csv                   everything that should be checked against the page
+  entries/1947.csv.gz …          the OCR text of each catalog entry, with how it was resolved
+  coverage.csv                   renewals found vs. the catalog's printed totals
+  catalog_counts.csv             the printed totals themselves
+  sources.csv                    every catalog volume used, with archive.org / HathiTrust / Google links
+docs/
+  catalog-third-series.md        the catalog: series, parts, renewal sections, totals
+  registration-numbers.md        registration classes and number series, 1909–1978
+  entry-format.md                how a renewal entry is written (the cataloging conventions)
+  data-dictionary.md             every column in every file
+  methodology.md                 how the data was made, and how accurate it is
+  linking-copyright-office-data.md   joining to the Office's 1978– renewal records
+tools/                           the scripts used, with notes
+```
+
+## Rechecks
+
+`data/rechecks.csv` lists every row a careful user should look at, with a link
+to the page image:
+
+| Reason | Rows | Priority |
+|---|---|---|
+| Incomplete parse (a field could not be read) | 19,194 | high |
+| OCR readings that still disagree | 1,329 | high |
+| Suspect renewal number | 15 | high |
+| Fields filled by a local language model (checked, but not seen by a person) | 9,258 | medium |
+| Dates outside the 28-year pattern (often genuine) | 4,290 | medium |
+| Periodical/series title or owner carried over from a heading above | 60,883 | low |
+
+The file is sorted high → low. Carried-over headings are usually right, but
+where the heading itself was not read the issue line inherits the previous
+heading on the page, so a spot check of these is worthwhile before relying
+on them for a particular title.
+
+## Sources
+
+The page images are the copies of the *Catalog of Copyright Entries* digitized
+by the Internet Archive, HathiTrust and Google, mostly through the University
+of Pennsylvania's Online Books Page listing. The catalog is a work of the United
+States government.
+
+## Status and contributions
+
+Corrections are welcome as issues or pull requests: give the renewal number,
+the field, and what the page shows.
+
+## License
+
+Data and documentation: CC0 1.0. Code in `tools/`: MIT. See `LICENSE`. The
+catalog itself is a U.S. government work.
