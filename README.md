@@ -13,6 +13,34 @@ Renewals from 1978 on are in the Copyright Office's own online records. The
 data to them, and `tools/cce_co_renewals.py` converts the Office's bulk renewal
 file into the same keys.
 
+## Disclaimer
+
+**This is a research aid, not a primary source.** The data was transcribed by
+optical character recognition from scanned copies of the *Catalog of Copyright
+Entries*, Third Series, and divided into fields by software, including in some
+cases a language model. It contains errors and omissions. Some are flagged in
+`data/rechecks.csv`; many are not. Always check an entry against the linked page
+image.
+
+The *Catalog* itself was a published index to the Copyright Office's records,
+not the records themselves. The official records of the U.S. Copyright Office
+are the authoritative source for whether a work was registered or renewed.
+
+**The absence of a renewal from this dataset does not mean that a copyright was
+not renewed or that a work is in the public domain.** A renewal may be missing
+because of transcription errors, because it was listed under a different title,
+name or class, or because it appears in a part of the *Catalog* not covered
+here, such as the renewals of books and of contributions to periodicals listed
+in Part 1. Equally, a renewal listed here does not establish that the renewal
+was valid or timely, that the work was protected, or who owns the copyright
+today.
+
+This dataset is provided as is, without warranty of any kind. It is not
+affiliated with or endorsed by the U.S. Copyright Office. Nothing here is legal
+advice. To establish the copyright status of a work, consult an attorney or ask
+the Copyright Office to search its records (see Copyright Office Circular 22,
+*How to Investigate the Copyright Status of a Work*).
+
 ## At a glance
 
 | | |

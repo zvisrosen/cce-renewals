@@ -16,6 +16,7 @@ as it was run, and still has the working paths of the original build in it.
 | `cce_local_parse.py` | Fills incomplete entries with a local model through Ollama (`qwen3:14b` was used); `--bench` scores it against a hand-checked set. |
 | `cce_vision_parse.py` | The same with a vision model reading the column image (tested, not used). |
 | `cce_co_renewals.py` | Converts the Copyright Office's 1978– renewal data into flat tables and links them to this dataset. See `docs/linking-copyright-office-data.md`. |
+| `cce_co_merge_tabular.py` | Adds titles and claimants (with their codes) from the Office's tabular renewal export to the output of `cce_co_renewals.py`, joining on the renewal number. |
 
 ## pipeline/
 

@@ -274,14 +274,33 @@ def cce_years(dates: str) -> list:
 
 
 def cce_reg_index(path: Path) -> dict:
-    """reg_key -> CCE entries (1947-77) that renew that registration."""
+    """reg_key -> CCE renewals (1947-77) of that registration.
+
+    Accepts the repository's data/renewals folder (or one of its CSVs), or an
+    older cce_renewals_entries.csv. Each value is a dict with the copyright
+    years ("yrs") used for matching, plus fields to report."""
+    files = sorted(path.glob("*.csv")) if path.is_dir() else [path]
     idx = defaultdict(list)
-    with open(path, encoding="utf-8-sig", newline="") as fh:
-        for e in csv.DictReader(fh):
-            for x in (e.get("reg_numbers") or "").split(";"):
-                k = reg_key(x)
-                if k:
-                    idx[k].append(e)
+    for f in files:
+        with open(f, encoding="utf-8-sig", newline="") as fh:
+            for e in csv.DictReader(fh):
+                if "renewal_key" in e:            # data/renewals/YYYY.csv
+                    k = reg_key(e.get("reg_key") or "")
+                    if k and (e.get("reg_year") or "").isdigit():
+                        idx[k].append({"yrs": [int(e["reg_year"])], "id": e["renewal_key"],
+                                       "r": e["renewal_key"], "dates": e.get("reg_date", ""),
+                                       "class": e.get("class", ""),
+                                       "text": e.get("title") or e.get("heading") or ""})
+                    continue
+                cat = int(e["year"]) if (e.get("year") or "").isdigit() else 9999
+                # only copyright dates: renewal dates fall within 20 years of the catalog year
+                yrs = [y for y in cce_years(e.get("dates", "")) if y <= cat - 20]
+                for x in (e.get("reg_numbers") or "").split(";"):
+                    k = reg_key(x)
+                    if k and yrs:
+                        idx[k].append({"yrs": yrs, "id": e.get("entry_id", ""), "r": e.get("r_numbers", ""),
+                                       "dates": e.get("dates", ""), "class": e.get("class", ""),
+                                       "text": e.get("text", "") or ""})
     return idx
 
 
@@ -289,7 +308,7 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("input", help="renewal_YYYY_MM.zip or .csv from the Copyright Office")
     ap.add_argument("--out", help="output folder (default: <input name>_parsed next to the input)")
-    ap.add_argument("--cce", help="cce_renewals_entries.csv, to list registrations renewed in both")
+    ap.add_argument("--cce", help="the data/renewals folder of this repository, to list registrations renewed in both")
     ap.add_argument("--limit", type=int, help="stop after N records (for testing)")
     args = ap.parse_args()
 
@@ -346,26 +365,21 @@ def main():
                 open(out / "co_cce_links.csv", "w", encoding="utf-8", newline="") as fl:
             w = csv.writer(fl)
             w.writerow(["reg_key", "match", "co_renewal", "co_renewal_date", "co_reg_date", "co_class",
-                        "cce_entry_id", "cce_r_numbers", "cce_dates", "cce_class", "cce_text"])
+                        "cce_entry", "cce_renewal", "cce_reg_date", "cce_class", "cce_text"])
             for rec in csv.DictReader(fr):
                 coy = int(rec["reg_year"]) if rec["reg_year"].isdigit() else None
                 for k in rec["reg_key"].split(";"):
                     for e in idx.get(k, []):
                         # registration numbers were restarted several times, so the same
                         # number + a matching year is needed for it to be the same work
-                        # only copyright dates: a renewal comes 27-28 years later, so
-                        # dates within 20 years of the catalog year are renewal dates
-                        cat = int(e["year"]) if (e.get("year") or "").isdigit() else 9999
-                        yrs = [y for y in cce_years(e.get("dates", "")) if y <= cat - 20]
-                        if coy is None or not yrs:
+                        if coy is None:
                             continue
-                        d = min(abs(coy - y) for y in yrs)
+                        d = min(abs(coy - y) for y in e["yrs"])
                         if d > 1:
                             continue
                         w.writerow([k, "same year" if d == 0 else "year off by 1", rec["renewal_key"],
                                     rec["renewal_date"], rec["reg_date"], rec["class"],
-                                    e.get("entry_id", ""), e.get("r_numbers", ""), e.get("dates", ""),
-                                    e.get("class", ""), (e.get("text", "") or "")[:300]])
+                                    e["id"], e["r"], e["dates"], e["class"], e["text"][:300]])
                         n += 1
         print(f"Links to CCE  : {n:,} (registrations renewed in both; see co_cce_links.csv)")
     print(f"Output        : {out.resolve()}")
