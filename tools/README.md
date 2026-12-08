@@ -24,7 +24,7 @@ Run in this order after OCR: `load.py`, `seq4.py`, `resolve4.py` (settle OCR
 disagreements), `build_parsed.py` (parse with `parse_entries.py`), `fill_bare.py`
 and `alt_parse.py` (use the MinerU/PaddleOCR readings for incomplete entries),
 `merge_llm.py` (accept model answers that pass `validate_llm.py`), `export.py`,
-then `repo_split.py` to write `data/`. `runall.py` chains the first steps. Finally `merge_stanford.py` adds the Stanford book renewals and strips section headings from titles; it works directly on `data/`.
+then `repo_split.py` to write `data/`. `runall.py` chains the first steps. Finally `merge_stanford.py` adds the Stanford book renewals and strips section headings from titles; it works directly on `data/`. `merge_gutenberg.py` (with `gutenberg_renewals.py`) checks a section against a Project Gutenberg transcription, e.g. `merge_gutenberg.py . art 54152=54152-0.txt 54299=54299-0.txt 70611=70611-0.txt`.
 Intermediate files are Python pickles under `/tmp` and are not included; the
 OCR readings are large and are available on request.
 

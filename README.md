@@ -14,6 +14,11 @@ which Stanford makes available for reuse. Those rows have `source` = "Stanford
 Copyright Renewal Database" and no page link; everything else was transcribed
 for this project.
 
+The works of art and prints section (1951–1977) has also been checked against
+Project Gutenberg's proofread transcriptions (ebooks 54152, 54299 and 70611).
+For the 9,781 renewals in both, the Gutenberg reading of the numbers, dates,
+title and claimants is used, and the notes column says so.
+
 Renewals from 1978 on are in the Copyright Office's own online records. The
 [linking guide](docs/linking-copyright-office-data.md) explains how to join this
 data to them, and `tools/cce_co_renewals.py` converts the Office's bulk renewal
@@ -50,7 +55,7 @@ the Copyright Office to search its records (see Copyright Office Circular 22,
 
 | | |
 |---|---|
-| Renewals | 620,967 distinct renewal numbers: 491,480 transcribed here, 129,487 book renewals from Stanford |
+| Renewals | 620,970 distinct renewal numbers: 491,483 transcribed here or from Gutenberg, 129,487 book renewals from Stanford |
 | Fully parsed (transcribed here) | 472,286 (96.1%): renewal date, registration number, copyright date and claimant all present |
 | Partly parsed | 17,185 |
 | Number only | 1,873 (the renewal number is known but its entry text is not) |
@@ -103,15 +108,16 @@ to the page image:
 
 | Reason | Rows | Priority |
 |---|---|---|
-| Incomplete parse (a field could not be read) | 19,194 | high |
+| Incomplete parse (a field could not be read) | 18,345 | high |
 | OCR readings that still disagree | 1,329 | high |
 | Suspect renewal number | 15 | high |
-| Fields filled by a local language model (checked, but not seen by a person) | 9,258 | medium |
-| Dates outside the 28-year pattern (often genuine) | 4,290 | medium |
-| Our reading and Stanford's differ (renewals in both) | 2,481 | medium |
+| Fields filled by a local language model (checked, but not seen by a person) | 9,041 | medium |
+| Dates outside the 28-year pattern (often genuine) | 4,262 | medium |
+| Our reading and Stanford's differ (renewals in both) | 2,410 | medium |
 | Stanford record with a suspect renewal number (a series whose numbers belong to other works) | 785 | medium |
 | Periodical/series title or owner carried over from a heading above | 60,883 | low |
 | Stanford record incomplete or outside the 28-year pattern | 2,597 | low |
+| Our OCR and Gutenberg's transcription differ (Gutenberg used), or the renewal number is used in another section | 413 | low |
 
 The file is sorted high → low. Carried-over headings are usually right, but
 where the heading itself was not read the issue line inherits the previous
@@ -125,7 +131,10 @@ by the Internet Archive, HathiTrust and Google, mostly through the University
 of Pennsylvania's Online Books Page listing. The catalog is a work of the United
 States government. Book renewals 1950–77 are from Stanford University
 Libraries' Copyright Renewal Database (data file of April 27, 2017), itself
-built on Project Gutenberg's transcriptions of Part 1.
+built on Project Gutenberg's transcriptions of Part 1. The art and prints
+section was checked against Project Gutenberg's transcriptions "U.S. Copyright
+Renewals: Artwork" 1951–1959, 1960–1964 and 1965–1977, produced by Distributed
+Proofreaders.
 
 ## Status and contributions
 

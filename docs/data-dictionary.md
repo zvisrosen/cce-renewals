@@ -25,7 +25,7 @@ One row per renewal number, in the file for the catalog year it was printed in.
 | `claimant_text` | The full claimant text as printed. |
 | `cross_refs` | Cross-references printed just above the entry (`X. SEE Y.`). |
 | `catalog_year`, `catalog_half` | The catalog issue: year and `JanJun`, `JulDec`, `Year`, or a 1978 quarter. |
-| `source` | The scanned volume (see `data/sources.csv`), or `Stanford Copyright Renewal Database` for book renewals merged from Stanford's file. |
+| `source` | The scanned volume (see `data/sources.csv`), `Stanford Copyright Renewal Database` for book renewals merged from Stanford's file, or `Project Gutenberg ebook N` for the few renewals found only in a Gutenberg transcription. |
 | `printed_page` | Page number printed on the catalog page, where it could be read. |
 | `link` | Link to the page image (Internet Archive, HathiTrust or the Online Books Page PDF). |
 | `entry_id` | The entry in `data/entries/` the renewal was parsed from. |

@@ -55,6 +55,10 @@ numbers in Stanford's file that mostly belong to other works in the music,
 periodicals and drama sections; these and two similar serialized-story series
 are flagged as suspect.
 
+The works of art section for 1951–77 has also been transcribed by Project
+Gutenberg, and that proofread transcription was used to check and correct the
+OCR reading here (see [methodology.md](methodology.md)).
+
 ## How a renewal section is arranged
 
 * **Order.** Entries are arranged alphabetically, usually by title (music, film,

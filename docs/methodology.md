@@ -100,7 +100,27 @@ The same step strips the catalog's section heading ("RENEWAL REGISTRATIONS …
 are interfiled.") from 330 titles where the parser had attached it to the first
 entry on a page.
 
-## 6. What to expect
+## 6. Works of art: Project Gutenberg
+
+Distributed Proofreaders transcribed the works of art section for
+1951–77 for Project Gutenberg. `tools/pipeline/gutenberg_renewals.py` reads
+those texts with the same entry parser, and `merge_gutenberg.py` merges them:
+
+* 9,781 renewals are in both. For these the Gutenberg reading of the numbers,
+  dates, title, credits and claimants is used, since it was proofread against
+  the page, unless a Gutenberg date fails the 28-year or catalog-year check and
+  ours passes (e.g. R92407, renewed "1992-03-27" in the transcription).
+* The two agreed on the registration number 96% of the time. In the 388
+  renewals where they differ our OCR value is kept in `notes`; spot checks
+  favour Gutenberg (our OCR had repeated J22635 down a run of consecutive Walt
+  Disney registrations that Gutenberg reads J22624, J22625 …).
+* 25 renewal numbers are in Gutenberg's art section and in another section here;
+  both are kept and listed for checking.
+* 3 renewals were only in Gutenberg and were added; 1,165 rechecks were cleared.
+* Gutenberg does not include the separate commercial prints and labels section,
+  so about 1,960 renewals there rest on our OCR alone.
+
+## 7. What to expect
 
 * **Renewal numbers** are the most reliable field: every one was read by at
   least two OCR families or checked against the sequence.
