@@ -74,10 +74,16 @@ filled from the MinerU reading.
 
 Scan leaves with no entries at all in our OCR were read from the Internet
 Archive's OCR: 542 renewals were added this way (mostly 1973–74 music), each
-with a renewal date in the catalog year and a registration number. Some leaves
-are blank in the Internet Archive's scans themselves (15 pages of the July–
-December 1971 music volume, for example); `pages_to_review.csv` lists the pages
-still empty where the year's count falls short of the printed total.
+with a renewal date in the catalog year and a registration number. The remaining pages with no entries in years whose count falls short of the
+printed total were checked by eye. They are blank in the scanned copies, not
+bad scans; some carry a title or section page but no renewals. Most are
+harmless, but the 15 blank pages of the July–December 1971 music volume
+(pp. 2608–2637) are not: the alphabetical run jumps across each of them
+(JEANNIE to LADY'S LAMENT, PING-PONG to EL REMERO), the renewal-number sequence
+for July–December 1971 has about 700 more gaps than other years, and the volume
+is 715 short of its printed total of 5,034. Those pages were evidently left
+unprinted in the copy that was scanned, and need another copy of the volume.
+All are listed in `data/pages_to_review.csv` with what was found.
 
 Six pages that were still empty and turned out to have entries (dense
 periodical issue runs and poorly scanned 1974–75 music pages) were read by eye

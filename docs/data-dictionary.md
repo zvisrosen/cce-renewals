@@ -80,7 +80,8 @@ the renewals files, plus `note`. Applied by `tools/pipeline/apply_manual.py`.
 
 Pages with few or no entries in a year whose count falls short of the printed
 total, with the image folder and scan leaf (`tools/cce_pull_pages.py` copies
-them out). Most remaining ones are blank in the available scans.
+them out). All have been checked by eye (`checked`); the July–December 1971 music
+pages are unprinted in the scanned copy and need another copy.
 
 ## data/coverage.csv, data/catalog_counts.csv
 
