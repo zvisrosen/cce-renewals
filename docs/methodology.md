@@ -64,10 +64,23 @@ registration number, claimant and description that belong to it. It also:
   resolved values list the numbers as printed, not the ranges expanded).
 
 Where the first reading of a page was incomplete, the same parser was run on the
-MinerU and PaddleOCR readings of that page and their fields used instead
+MinerU and PaddleOCR readings of that page, and on the Internet Archive's own
+OCR of the scan, and their fields used instead (a registration number from one
+of these readings is kept only if it is among the numbers resolved for that
+entry, or within two digits of one, in which case the resolved number is used)
 (about 8,600 renewals). On about 110 periodicals pages the first model had read
 issue tables as two separate columns and dropped the issue lines; these were
 filled from the MinerU reading.
+
+Scan leaves with no entries at all in our OCR were read from the Internet
+Archive's OCR: 542 renewals were added this way (mostly 1973–74 music), each
+with a renewal date in the catalog year and a registration number. Some leaves
+are blank in the Internet Archive's scans themselves (15 pages of the July–
+December 1971 music volume, for example); `pages_to_review.csv` lists the pages
+still empty where the year's count falls short of the printed total.
+
+Printed page numbers misread by OCR (often the running head's year) were
+repaired from the scan sequence (`fix_pages.py`).
 
 ## 4. Filling gaps with a local language model
 

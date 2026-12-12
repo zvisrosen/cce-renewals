@@ -63,10 +63,10 @@ the Copyright Office to search its records (see Copyright Office Circular 22,
 
 | | |
 |---|---|
-| Renewals | 661,120 distinct renewal numbers: 494,528 transcribed here or from Gutenberg, 129,292 book renewals from Stanford, 37,300 contributions to periodicals and other Part 1 renewals from NYPL |
-| Fully parsed (transcribed here) | 474,693 (96.0%): renewal date, registration number, copyright date and claimant all present |
-| Partly parsed | 17,530 |
-| Number only | 2,168 (the renewal number is known but its entry text is not) |
+| Renewals | 661,637 distinct renewal numbers: 495,070 transcribed here or from Gutenberg, 129,272 book renewals from Stanford, 37,295 contributions to periodicals and other Part 1 renewals from NYPL |
+| Fully parsed (transcribed here) | 476,293 (96.2%): renewal date, registration number, copyright date and claimant all present |
+| Partly parsed | 17,190 |
+| Number only | 1,450 (the renewal number is known but its entry text is not) |
 | Cross-references | 136 |
 | Catalog volumes used | 32 years, 13 classes of renewal section (see `data/sources.csv`) |
 
@@ -74,13 +74,13 @@ Renewals counted against the totals the Copyright Office printed in each volume:
 
 | Class | Printed totals | Renewals found | |
 |---|---|---|---|
-| Music | 307,441 | 305,086 | 99.2% |
-| Motion pictures | 27,182 | 27,392 | 100.8% |
-| Drama | 21,092 | 21,264 | 100.8% |
-| Maps | 9,827 | 9,771 | 99.4% |
-| Works of art | 9,629 | 9,964 | 103.5% |
-| Commercial prints | 2,103 | 1,973 | 93.8% |
-| Periodicals | 107,325 | 97,648 | 91.0% |
+| Music | 307,441 | 306,001 | 99.5% |
+| Motion pictures | 27,182 | 27,431 | 100.9% |
+| Drama | 21,092 | 21,114 | 100.1% |
+| Maps | 9,827 | 9,815 | 99.9% |
+| Works of art | 9,629 | 9,899 | 102.8% |
+| Commercial prints | 2,103 | 1,965 | 93.4% |
+| Periodicals | 107,325 | 97,390 | 90.7% |
 
 The printed totals are not exact entry counts, and the periodicals shortfall is
 concentrated in 1951–60. For 1955–60, re-reading every renewal page with a
@@ -116,19 +116,19 @@ to the page image:
 
 | Reason | Rows | Priority |
 |---|---|---|
-| Incomplete parse (a field could not be read) | 18,671 | high |
+| Incomplete parse (a field could not be read) | 17,613 | high |
 | OCR readings that still disagree | 1,329 | high |
-| Suspect renewal number | 16 | high |
-| Fields filled by a local language model (checked, but not seen by a person) | 8,439 | medium |
-| Dates outside the 28-year pattern (often genuine) | 5,065 | medium |
-| Our reading and Stanford's differ, and NYPL's data did not settle it | 2,447 | medium |
-| Renewal number also used for a different registration in NYPL's Part 1 data | 1,327 | medium |
-| Renewal number recovered from a printed range or list, out of sequence | 204 | medium |
+| Suspect renewal number | 30 | high |
+| Fields filled by a local language model (checked, but not seen by a person) | 7,570 | medium |
+| Dates outside the 28-year pattern (often genuine) | 5,118 | medium |
+| Our reading and Stanford's differ, and NYPL's data did not settle it | 2,467 | medium |
+| Renewal number also used for a different registration in NYPL's Part 1 data | 1,348 | medium |
+| Renewal number recovered from a printed range or list, or from IA's OCR, out of sequence | 223 | medium |
 | Stanford record with a suspect renewal number | 19 | medium |
 | Periodical/series title or owner carried over from a heading above | 61,618 | low |
-| Reading differs from NYPL's data (NYPL used, older value in notes) | 4,629 | low |
+| Reading differs from NYPL's data (NYPL used, older value in notes) | 4,638 | low |
 | Stanford or NYPL record incomplete or outside the 28-year pattern | 2,354 | low |
-| Our OCR and Gutenberg's transcription differ (Gutenberg used), or the number is used in another section | 146 | low |
+| Our OCR and Gutenberg's transcription differ (Gutenberg used), or the number is used in another section | 157 | low |
 
 The file is sorted high → low. Carried-over headings are usually right, but
 where the heading itself was not read the issue line inherits the previous

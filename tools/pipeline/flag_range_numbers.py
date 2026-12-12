@@ -38,7 +38,8 @@ def main(repo, old_dir):
     for k, r in rows.items():
         if r["source"].startswith(EXT) or k in old or not k[1:].isdigit():
             continue
-        r["notes"] = "; ".join(x for x in (r["notes"], "renewal number recovered from a printed range or list") if x)
+        if "Internet Archive's OCR" not in r["notes"]:
+            r["notes"] = "; ".join(x for x in (r["notes"], "renewal number recovered from a printed range or list") if x)
         i = bisect.bisect_left(nums, int(k[1:]))
         neigh = [ref[j][1] for j in range(max(0, i - 5), min(len(ref), i + 5))]
         d = dt(r["renewal_date"])
@@ -56,7 +57,7 @@ def main(repo, old_dir):
         rc.append({"priority": "medium", "renewal_key": r["renewal_key"], "catalog_year": r["catalog_year"],
                    "catalog_half": r["catalog_half"], "class": r["class"], "source": r["source"],
                    "printed_page": r["printed_page"], "link": r["link"],
-                   "reason": "recovered renewal number out of sequence",
+                   "reason": "recovered renewal number out of sequence" if "Internet Archive" not in r["notes"] else "renewal from IA OCR out of sequence",
                    "detail": f"renewal date {r['renewal_date'] or '-'} doesn't fit the numbers around it"})
     pr = {"high": 0, "medium": 1, "low": 2}
     rc.sort(key=lambda r: pr.get(r["priority"], 3))

@@ -32,7 +32,10 @@ def iso(d):
     m = re.fullmatch(r"(\d{1,2})([A-Z][a-z]{2})(\d{2})", d or "")
     if not m:
         return ""
-    return f"19{m.group(3)}-{MON[m.group(2)]:02d}-{int(m.group(1)):02d}"
+    mo = {"Peb": "Feb", "Jum": "Jun", "Dee": "Dec", "Mav": "May", "Aup": "Aug"}.get(m.group(2), m.group(2))
+    if mo not in MON or not 1 <= int(m.group(1)) <= 31:
+        return ""
+    return f"19{m.group(3)}-{MON[mo]:02d}-{int(m.group(1)):02d}"
 
 
 def reg_key(v):

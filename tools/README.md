@@ -12,6 +12,7 @@ as it was run, and still has the working paths of the original build in it.
 | `cce_transcribe.py` | Splits each page into columns and runs an OCR model over them: `--model lighton`, `glm`, `mineru` (MinerU2.5, batched on one GPU, `--batch 15`) or `paddle` (PaddleOCR PP-OCRv5). Needs a CUDA GPU; tested on 16 GB. |
 | `cce_ia_ocr.py` | Fetches the Internet Archive's own OCR text for the same pages, as a third reading. |
 | `cce_compare.py` | Aligns two or more readings of a page and lists the renewal numbers, registration numbers and dates on which they disagree, voting by model family. |
+| `cce_pull_pages.py` | Copies the page images listed in `data/pages_to_review.csv` out of the image folders for checking by eye. |
 | `cce_problem_pages.py` | Picks the pages with the most open disagreements for re-reading. |
 | `cce_local_parse.py` | Fills incomplete entries with a local model through Ollama (`qwen3:14b` was used); `--bench` scores it against a hand-checked set. |
 | `cce_vision_parse.py` | The same with a vision model reading the column image (tested, not used). |

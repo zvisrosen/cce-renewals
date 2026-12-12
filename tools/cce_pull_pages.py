@@ -1,0 +1,78 @@
+#!/usr/bin/env python3
+"""
+cce_pull_pages.py - copy the page images listed in pages_to_review.csv out of the
+cce_fetch.py image folders, so they can be checked by eye.
+
+Usage
+  python cce_pull_pages.py --input F:\\Downloads\\cce_renewals --list pages_to_review.csv
+  (writes to F:\\Downloads\\cce_renewals\\pages_to_review\\ unless --out is given)
+
+Each image is copied as  <year>_<half>_<class>_p<printed page>_<leaf>.<ext>
+e.g. 1971_JulDec_music_p2609_n0927.jpg. The scan leaf is worked out from the
+neighbouring page, so if a copied image shows the wrong page, the right one is
+a leaf or two either side; --spread 1 also copies the leaves either side.
+"""
+import argparse, csv, os, re, shutil, sys
+
+
+def find_image(folder, leaf):
+    if not os.path.isdir(folder):
+        return None
+    files = sorted(f for f in os.listdir(folder) if re.search(r"\.(jpe?g|jp2|png|tiff?)$", f, re.I))
+    m = re.fullmatch(r"n(\d+)", leaf)
+    if m:
+        n = int(m.group(1))
+        for f in files:
+            k = re.fullmatch(r"n0*(\d+)\.\w+", f)
+            if k and int(k.group(1)) == n:
+                return os.path.join(folder, f)
+        return None
+    m = re.fullmatch(r"pdf p(\d+)", leaf)
+    if m:
+        n = int(m.group(1))
+        for f in files:                       # p0016.png, page_16.jpg, ..._016.png
+            k = re.search(r"(\d+)\.\w+$", f)
+            if k and int(k.group(1)) == n:
+                return os.path.join(folder, f)
+        if 0 < n <= len(files):               # fall back to position in the folder
+            return os.path.join(folder, files[n - 1])
+    return None
+
+
+def shift(leaf, d):
+    m = re.fullmatch(r"n(\d+)", leaf)
+    if m:
+        return f"n{int(m.group(1)) + d:0{len(m.group(1))}d}"
+    m = re.fullmatch(r"pdf p(\d+)", leaf)
+    return f"pdf p{int(m.group(1)) + d}" if m else leaf
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--input", required=True, help="the cce_renewals folder (contains images\\)")
+    ap.add_argument("--list", default="pages_to_review.csv")
+    ap.add_argument("--out", default=None)
+    ap.add_argument("--spread", type=int, default=0, help="also copy this many leaves either side")
+    a = ap.parse_args()
+    out = a.out or os.path.join(a.input, "pages_to_review")
+    os.makedirs(out, exist_ok=True)
+    found = missing = 0
+    for r in csv.DictReader(open(a.list, encoding="utf-8-sig")):
+        folder = os.path.join(a.input, "images", r["image_folder"])
+        for d in range(-a.spread, a.spread + 1):
+            leaf = shift(r["scan_leaf"], d)
+            src = find_image(folder, leaf)
+            tag = f"{r['catalog_year']}_{r['half']}_{r['class']}_p{r['printed_page']}_{leaf.replace(' ', '')}"
+            if d:
+                tag += f"_({'+' if d > 0 else ''}{d})"
+            if src:
+                shutil.copy2(src, os.path.join(out, tag + os.path.splitext(src)[1]))
+                found += 1
+            elif d == 0:
+                print(f"not found: {r['image_folder']} {r['scan_leaf']} (printed page {r['printed_page']})")
+                missing += 1
+    print(f"copied {found} images to {out}; {missing} not found")
+
+
+if __name__ == "__main__":
+    main()

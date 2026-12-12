@@ -47,7 +47,7 @@ for pk, ks in need.items():
                 a["claimants"], a["claimant_text"] = cur["claimants"], cur["claimant_text"]
             if cur["e"]["class"] in ("periodicals",) and a["parse"] == "partial" and a["renewal_date"] and a["reg"] and a["copyright_date"]:
                 a["parse"] = "full"
-            a["notes"] = cur.get("notes", []) + ["fields taken from the MinerU/Paddle reading of the page"]
+            a["notes"] = cur.get("notes", []) + ["fields taken from another OCR reading of the page (MinerU, PaddleOCR or the Internet Archive)"]
             best[k] = a
             stat[(cur["parse"], "->", a["parse"])] += 1
         else:
