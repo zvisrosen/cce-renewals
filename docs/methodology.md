@@ -87,7 +87,12 @@ renewals from its Google OCR text, each one a number missing from the
 sequence and dated where its neighbours are. That brings the volume to its
 printed total and the 1971 numbering gaps down to the usual level; titles from
 Google's OCR can have their words out of order, so these rows are listed in
-`rechecks.csv`.
+`rechecks.csv`. A second reading of the same pages with LightOn 4B gave clean
+titles but unreliable numbers on this degraded scan (about 40% of its renewal
+numbers belong to renewals printed elsewhere, and some repeat on a page), so it
+was used only for titles, credits and claimant text, and only where its entry
+matched a Google-read row by renewal number and registration number or ©
+date (212 rows; `titles_from_reread.py`).
 All are listed in `data/pages_to_review.csv` with what was found.
 
 Six pages that were still empty and turned out to have entries (dense

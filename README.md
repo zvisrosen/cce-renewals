@@ -128,7 +128,7 @@ to the page image:
 | Periodical/series title or owner carried over from a heading above | 61,618 | low |
 | Reading differs from NYPL's data (NYPL used, older value in notes) | 4,638 | low |
 | Stanford or NYPL record incomplete or outside the 28-year pattern | 2,354 | low |
-| From HathiTrust's copy of the 1971 music pages (Google OCR): incomplete / complete but title word order unchecked | 464 / 262 | medium / low |
+| From HathiTrust's copy of the 1971 music pages (Google OCR): incomplete / complete but title word order unchecked | 464 / 184 | medium / low |
 | Our OCR and Gutenberg's transcription differ (Gutenberg used), or the number is used in another section | 157 | low |
 
 The file is sorted high → low. Carried-over headings are usually right, but
