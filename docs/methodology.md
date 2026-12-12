@@ -120,7 +120,35 @@ those texts with the same entry parser, and `merge_gutenberg.py` merges them:
 * Gutenberg does not include the separate commercial prints and labels section,
   so about 1,960 renewals there rest on our OCR alone.
 
-## 7. What to expect
+## 7. Part 1 renewals from NYPL
+
+NYPL's cce-renewals project parsed Project Gutenberg's transcriptions of Part 1
+(books, pamphlets and contributions to periodicals) into one row per renewal
+and registration. `tools/pipeline/merge_nypl.py` merges it:
+
+* 37,347 renewals were new here, almost all class B contributions to
+  periodicals (1,000–2,400 a year from 1953), which Part 1 lists and the
+  periodicals sections do not.
+* 121,567 Stanford book renewals were confirmed; for 3,997 NYPL's registration
+  number or date was used instead (Stanford often repeats the first number of a
+  range, or pairs an interim AI number's date with the later A number).
+* 588 of the 785 Stanford "Superman" and serial-story rows flagged as suspect
+  were confirmed by NYPL, which has 551 Superman renewals in 1974 under numbers
+  that collide with nothing else; the flag was cleared for those.
+* 5,550 renewals transcribed here by OCR agreed with NYPL; for 1,083 (mostly
+  the 1950 combined volume, where our pairing of ranges was weakest) NYPL's
+  proofread reading was used. 1,109 renewal numbers are in NYPL's data for a
+  registration of a different class than ours, so one source has misread the
+  number; both are kept and listed.
+* Additional registrations of a renewal (an AI or AF before its A) are listed
+  in `notes`.
+
+Whether the periodicals sections' printed totals for 1955–60 included these
+Part 1 contributions is still open: adding them brings 1956–58 close to the
+printed figures (1957: 3,751 against 3,734), but overshoots 1955 and does not
+match the 1961–72 totals, which are already close without them.
+
+## 8. What to expect
 
 * **Renewal numbers** are the most reliable field: every one was read by at
   least two OCR families or checked against the sequence.

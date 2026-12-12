@@ -55,6 +55,10 @@ numbers in Stanford's file that mostly belong to other works in the music,
 periodicals and drama sections; these and two similar serialized-story series
 are flagged as suspect.
 
+Part 1 also carried the renewals of contributions to periodicals (class B
+registrations, earlier A5), which the periodicals sections do not repeat. These
+are merged from NYPL's cce-renewals data; see [methodology.md](methodology.md).
+
 The works of art section for 1951–77 has also been transcribed by Project
 Gutenberg, and that proofread transcription was used to check and correct the
 OCR reading here (see [methodology.md](methodology.md)).
