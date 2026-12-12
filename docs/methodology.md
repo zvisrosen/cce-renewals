@@ -81,8 +81,13 @@ harmless, but the 15 blank pages of the July–December 1971 music volume
 (pp. 2608–2637) are not: the alphabetical run jumps across each of them
 (JEANNIE to LADY'S LAMENT, PING-PONG to EL REMERO), the renewal-number sequence
 for July–December 1971 has about 700 more gaps than other years, and the volume
-is 715 short of its printed total of 5,034. Those pages were evidently left
-unprinted in the copy that was scanned, and need another copy of the volume.
+is 715 short of its printed total of 5,034. Those pages were left unprinted in the Internet Archive's copy; HathiTrust's
+copy (mdp.39015030755162) has them, and `merge_hathi_pages.py` added 726
+renewals from its Google OCR text, each one a number missing from the
+sequence and dated where its neighbours are. That brings the volume to its
+printed total and the 1971 numbering gaps down to the usual level; titles from
+Google's OCR can have their words out of order, so these rows are listed in
+`rechecks.csv`.
 All are listed in `data/pages_to_review.csv` with what was found.
 
 Six pages that were still empty and turned out to have entries (dense
