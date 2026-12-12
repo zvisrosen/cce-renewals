@@ -71,6 +71,17 @@ renewals). Useful for checking a parse or for re-parsing.
 | `resolution`, `to_check` | How disagreements were settled, and what is still open. |
 | `text` | The OCR text of the entry (first reading). |
 
+## data/pages_read_by_eye.csv
+
+Renewals transcribed by hand from page images where OCR failed. Same fields as
+the renewals files, plus `note`. Applied by `tools/pipeline/apply_manual.py`.
+
+## data/pages_to_review.csv
+
+Pages with few or no entries in a year whose count falls short of the printed
+total, with the image folder and scan leaf (`tools/cce_pull_pages.py` copies
+them out). Most remaining ones are blank in the available scans.
+
 ## data/coverage.csv, data/catalog_counts.csv
 
 `catalog_counts.csv` gives the number of renewals each catalog part reports;

@@ -79,6 +79,13 @@ are blank in the Internet Archive's scans themselves (15 pages of the July–
 December 1971 music volume, for example); `pages_to_review.csv` lists the pages
 still empty where the year's count falls short of the printed total.
 
+Six pages that were still empty and turned out to have entries (dense
+periodical issue runs and poorly scanned 1974–75 music pages) were read by eye
+from the page images: 734 renewals, 590 of them new
+(`data/pages_read_by_eye.csv`, applied by `apply_manual.py`). On page 402 of
+the 1969 periodicals volume this corrected 77 New York Times renewals that the
+OCR had paired with the wrong registrations.
+
 Printed page numbers misread by OCR (often the running head's year) were
 repaired from the scan sequence (`fix_pages.py`).
 
