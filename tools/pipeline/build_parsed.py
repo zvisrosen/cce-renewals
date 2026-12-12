@@ -65,12 +65,17 @@ for e in out:
     dts = [x for x in e["dates"].split(";") if x]
     used = set()
     keep = []
+    t_rs, t_gs = P.text_numbers(e["text"]) if hasattr(P, "text_numbers") else (set(), set())
     for r in rows:
         for k_, d_ in (("renewal_date", ""), ("reg", ""), ("label", ""), ("copyright_date", ""), ("heading", ""),
                        ("description", ""), ("claimant_text", ""), ("claimants", [])):
             r.setdefault(k_, d_)
         notes = []
-        v, ch = reconcile(r["r"], want, used)
+        if r["r"] in t_rs and r["r"] not in want and r["r"] not in used:
+            v, ch = r["r"], False          # implied by a printed range or list ("R56248-56251, 56246-56247")
+            stats["R from a printed range/list kept"] += 1
+        else:
+            v, ch = reconcile(r["r"], want, used)
         if ch is None:
             stats["R from text not in resolved data (dropped)"] += 1
             continue
@@ -78,7 +83,7 @@ for e in out:
             notes.append(f"R {r['r']} in the text read as {v}")
         r["r"] = v
         used.add(v)
-        if r["reg"] and regs and r["reg"] not in regs:
+        if r["reg"] and regs and r["reg"] not in regs and r["reg"] not in t_gs:
             v2, ch2 = reconcile(r["reg"], regs, set())
             if ch2:
                 notes.append(f"reg. {r['reg']} in the text read as {v2}")

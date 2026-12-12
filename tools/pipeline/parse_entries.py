@@ -63,6 +63,55 @@ def unjoin(t):
     return t
 
 
+R_LIST = re.compile(r"(R\s?\d{3,6}(?:\s?[-\u2013]\s?R?\s?\d{2,6})?)((?:\s?,\s?(?:and\s)?\d{4,6}(?:\s?[-\u2013]\s?\d{2,6})?)+)")
+REG_LIST = re.compile(r"\b([A-Z]{1,3}(?:\d-)?)(\s?\d{4,7}(?:\s?[-\u2013]\s?\d{2,7})?)((?:\s?,\s?\d{5,7}(?:\s?[-\u2013]\s?\d{2,7})?)+)")
+
+
+def fill_prefixes(t):
+    """'R56248-56251, 56246-56247' -> 'R56248-56251, R56246-56247'; likewise for
+    registration numbers 'E556992-556995, 556990-556991'."""
+    t = R_LIST.sub(lambda m: m.group(1) + re.sub(r"(,\s?(?:and\s)?)(\d)", r"\1R\2", m.group(2)), t)
+    t = REG_LIST.sub(lambda m: m.group(1) + m.group(2) + re.sub(r"(,\s?)(\d)", lambda k: k.group(1) + m.group(1).rstrip("-") + k.group(2), m.group(3)), t)
+    return t
+
+
+def _expand(prefix, a, b):
+    a = int(a); hs = b
+    hi = int(str(a)[:len(str(a)) - len(hs)] + hs) if len(hs) < len(str(a)) else int(hs)
+    return [f"{prefix}{n}" for n in range(a, hi + 1)] if 0 <= hi - a < 400 else [f"{prefix}{a}"]
+
+
+def expand_runs(flat, kind):
+    """Ordered numbers of each comma-joined run of ranges in `flat` (after fill_prefixes).
+    kind 'R' for renewal numbers, else registration numbers. Returns [(start, end, [numbers])]."""
+    if kind == "R":
+        item = r"R\s?(\d{3,6})(?:\s?[-\u2013]\s?R?\s?(\d{2,6}))?"
+        run = re.compile(item + r"(?:\s?,\s?(?:and\s)?" + item + r")*")
+    else:
+        item = r"([A-Z]{1,3}(?:\d-)?)\s?(\d{4,7})(?:\s?[-\u2013]\s?(\d{2,7}))?"
+        run = re.compile(item + r"(?:\s?,\s?" + item + r")*")
+    out = []
+    for m in run.finditer(flat):
+        nums = []
+        if kind == "R":
+            for a, b in re.findall(r"R\s?(\d{3,6})(?:\s?[-\u2013]\s?R?\s?(\d{2,6}))?", m.group(0)):
+                nums += _expand("R", a, b) if b else [f"R{int(a)}"]
+        else:
+            for pre, a, b in re.findall(r"([A-Z]{1,3}(?:\d-)?)\s?(\d{4,7})(?:\s?[-\u2013]\s?(\d{2,7}))?", m.group(0)):
+                pre = pre.replace("-", "")
+                nums += _expand(pre, a, b) if b else [f"{pre}{int(a)}"]
+        out.append((m.start(), m.end(), nums))
+    return out
+
+
+def text_numbers(text):
+    """All renewal and registration numbers implied by the ranges and lists in an entry."""
+    flat = fill_prefixes(re.sub(r"\s+", " ", text or ""))
+    rs = {n for _, _, ns in expand_runs(flat, "R") for n in ns}
+    gs = {n for _, _, ns in expand_runs(flat, "REG") for n in ns if not re.match(r"RR?\d", n)}
+    return rs, gs
+
+
 def parse_entry(e):
     raw = e["text"] or ""
     rows = []
@@ -72,6 +121,7 @@ def parse_entry(e):
         return rows
     t = unjoin(raw)
     t = LEAD_R.sub("", t, count=1)
+    t = fill_prefixes(t)
     head = ""
     m = CAPS_HEAD.match(t)
     if m and "©" not in m.group(1) and not re.search(r"\d{1,2}[A-Z][a-z]{2}\d{2}", m.group(1)) \
@@ -110,6 +160,8 @@ def parse_entry(e):
         newfmt = bool(before) and re.fullmatch(r"\S{5,10}[\s;,.:]*", flat[before[-1][0]:gp]) is not None
         after = [d for d in after if re.fullmatch(r"[\s;,.:]*", flat[rend:d[0]])]
         cont = prev is not None and re.fullmatch(r"[\s,;&]*(?:and\s*)?", flat[prev[0]:gp]) is not None
+        if cont and not prev[1][1] and after:
+            cont = False           # "R56248-56251, R56246-56247; 23Dec49; ...": the date follows the last range
         if cont:               # "...; R245888-245893, R245895-245899": same date and claimant
             rdate_p, rdate = prev[1]
             unit_end, claim_txt, core_end = rend, prev[2], prev[3]
@@ -151,7 +203,7 @@ def parse_entry(e):
             if lab and lab.start() + start > cfrom:
                 cfrom = start + lab.end()
             claim_txt = flat[cfrom:core_end]
-        claim_txt = tidy(re.sub(r"^\s*[.;,]\s*", "", claim_txt))
+        claim_txt = tidy(re.sub(r"^\s*(?:[-\u2013]\s?\d{2,7})?(?:\s?,\s?[A-Z]{0,3}\d{4,7}(?:\s?[-\u2013]\s?\d{2,7})?)*\s*[.;,]?\s*", "", claim_txt))
         cls = claimants(claim_txt)
         # a list of © dates and numbers followed by one or more ranges of renewal numbers:
         # "© 12Nov31, B133827; 12Dec31, B137622; ... 9Nov59; R245888-245893, R245895-245899"
@@ -207,6 +259,55 @@ def parse_entry(e):
             poff += len(rs)
         prev = (rend, (rdate_p, rdate), claim_txt, core_end, start)
         start = unit_end
+    return _pair_runs(rows, flat)
+
+
+def _pair_runs(rows, flat):
+    """A run of renewal ranges ('R56248-56251, R56246-56247; 23Dec49; ...') after one
+    copyright block with a run of registration ranges of the same length: pair them
+    in order, and share the renewal date and claimant across the run."""
+    if len(rows) < 2:
+        return rows
+    by = {r["r"]: r for r in rows}
+    rruns = [x for x in expand_runs(flat, "R") if len(x[2]) > 1]
+    gruns = expand_runs(flat, "REG")
+    prev_end = 0
+    for rs_, re_, rnums in rruns:
+        members = [by[n] for n in rnums if n in by]
+        if len(members) < 2:
+            prev_end = re_; continue
+        # registration numbers printed between the previous run and this one
+        g = [n for gs_, ge_, ns in gruns if prev_end <= gs_ < rs_ for n in ns if not n.startswith("R")]
+        seg = flat[prev_end:rs_]
+        cds = list(dict.fromkeys(re.findall(r"\b\d{1,2}[A-Z][a-z]{2}\d{2}\b", seg[seg.rfind("©") if "©" in seg else 0:])))
+        if len(g) == len(rnums) and (len(cds) <= 1 or len(cds) == len(g)):
+            for i, (n, gnum) in enumerate(zip(rnums, g)):
+                if n in by:
+                    by[n]["reg"] = gnum
+                    if len(cds) == len(g):
+                        by[n]["copyright_date"] = cds[i]
+                    elif cds and not by[n].get("copyright_date"):
+                        by[n]["copyright_date"] = cds[0]
+        for f in ("description", "heading"):
+            v = next((m[f] for m in members if m.get(f)), "")
+            for m in members:
+                if not m.get(f):
+                    m[f] = v
+        for f in ("renewal_date", "claimant_text"):
+            vals = {m[f] for m in members if m.get(f)}
+            if len(vals) == 1:
+                v = vals.pop()
+                for m in members:
+                    if not m.get(f):
+                        m[f] = v
+        cls = next((m["claimants"] for m in members if m.get("claimants")), [])
+        for m in members:
+            if not m.get("claimants") and cls:
+                m["claimants"] = cls
+            if m["parse"] in ("partial", "number only"):
+                m["parse"] = "full" if (m["renewal_date"] and (m["reg"] or m.get("label")) and m["copyright_date"]
+                                        and m["claimants"]) else "partial"
+        prev_end = re_
     return rows
 
 
@@ -224,7 +325,8 @@ def strip_xrefs(desc):
         return desc, ""
     rest = desc[m.end():]
     semi = rest.find("; ")
-    cut = rest.rfind(". ", 0, semi) if semi > 0 else rest.find(". ")
+    caps = re.search(r"\.\s(?=(?:THE |A |AN |LE |LA |LES |DAS |DER |DIE |EL |IL )?[A-Z0-9][A-Z0-9'’\-]{2,}[,;.\s])", rest[:semi] if semi > 0 else rest)
+    cut = caps.start() if caps else (rest.rfind(". ", 0, semi) if semi > 0 else rest.find(". "))
     if cut < 0:
         return desc, ""
     st = m.end() + cut + 2

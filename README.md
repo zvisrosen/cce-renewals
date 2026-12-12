@@ -15,7 +15,7 @@ Copyright Renewal Database" and no page link.
 
 Part 1 also lists renewals of **contributions to periodicals** (class B
 registrations), which are not in the periodicals sections and not in Stanford's
-Class A file. These 37,347 renewals, 1953–1977, come from
+Class A file. These 37,300 renewals, 1953–1977, come from
 [NYPL's cce-renewals](https://github.com/NYPL/cce-renewals) parse of the same
 Gutenberg transcriptions (`source` = "NYPL cce-renewals"). NYPL's data was also
 used to check the Stanford rows (it pairs each renewal with its own registration
@@ -24,7 +24,7 @@ renewals in both Part 1 and our OCR.
 
 The works of art and prints section (1951–1977) has also been checked against
 Project Gutenberg's proofread transcriptions (ebooks 54152, 54299 and 70611).
-For the 9,781 renewals in both, the Gutenberg reading of the numbers, dates,
+For the 9,820 renewals in both, the Gutenberg reading of the numbers, dates,
 title and claimants is used, and the notes column says so.
 
 Renewals from 1978 on are in the Copyright Office's own online records. The
@@ -63,10 +63,10 @@ the Copyright Office to search its records (see Copyright Office Circular 22,
 
 | | |
 |---|---|
-| Renewals | 658,317 distinct renewal numbers: 491,483 transcribed here or from Gutenberg, 129,487 book renewals from Stanford, 37,347 contributions to periodicals and other Part 1 renewals from NYPL |
-| Fully parsed (transcribed here) | 472,286 (96.1%): renewal date, registration number, copyright date and claimant all present |
-| Partly parsed | 17,185 |
-| Number only | 1,873 (the renewal number is known but its entry text is not) |
+| Renewals | 661,120 distinct renewal numbers: 494,528 transcribed here or from Gutenberg, 129,292 book renewals from Stanford, 37,300 contributions to periodicals and other Part 1 renewals from NYPL |
+| Fully parsed (transcribed here) | 474,693 (96.0%): renewal date, registration number, copyright date and claimant all present |
+| Partly parsed | 17,530 |
+| Number only | 2,168 (the renewal number is known but its entry text is not) |
 | Cross-references | 136 |
 | Catalog volumes used | 32 years, 13 classes of renewal section (see `data/sources.csv`) |
 
@@ -74,13 +74,13 @@ Renewals counted against the totals the Copyright Office printed in each volume:
 
 | Class | Printed totals | Renewals found | |
 |---|---|---|---|
-| Music | 307,441 | 304,339 | 99.0% |
-| Motion pictures | 27,182 | 27,378 | 100.7% |
-| Drama | 21,092 | 21,058 | 99.8% |
-| Maps | 9,827 | 9,745 | 99.2% |
-| Works of art | 9,629 | 9,921 | 103.0% |
-| Commercial prints | 2,103 | 1,974 | 93.9% |
-| Periodicals | 107,325 | 95,769 | 89.2% |
+| Music | 307,441 | 305,086 | 99.2% |
+| Motion pictures | 27,182 | 27,392 | 100.8% |
+| Drama | 21,092 | 21,264 | 100.8% |
+| Maps | 9,827 | 9,771 | 99.4% |
+| Works of art | 9,629 | 9,964 | 103.5% |
+| Commercial prints | 2,103 | 1,973 | 93.8% |
+| Periodicals | 107,325 | 97,648 | 91.0% |
 
 The printed totals are not exact entry counts, and the periodicals shortfall is
 concentrated in 1951–60. For 1955–60, re-reading every renewal page with a
@@ -116,18 +116,19 @@ to the page image:
 
 | Reason | Rows | Priority |
 |---|---|---|
-| Incomplete parse (a field could not be read) | 18,345 | high |
+| Incomplete parse (a field could not be read) | 18,671 | high |
 | OCR readings that still disagree | 1,329 | high |
-| Suspect renewal number | 15 | high |
-| Fields filled by a local language model (checked, but not seen by a person) | 9,041 | medium |
-| Dates outside the 28-year pattern (often genuine) | 4,262 | medium |
-| Our reading and Stanford's differ, and NYPL's data did not settle it | 2,260 | medium |
-| Renewal number also used for a different registration in NYPL's Part 1 data | 1,109 | medium |
-| Stanford record with a suspect renewal number | 20 | medium |
-| Periodical/series title or owner carried over from a heading above | 60,883 | low |
-| Reading differs from NYPL's data (NYPL used, older value in notes) | 5,080 | low |
-| Stanford or NYPL record incomplete or outside the 28-year pattern | 2,387 | low |
-| Our OCR and Gutenberg's transcription differ (Gutenberg used), or the renewal number is used in another section | 413 | low |
+| Suspect renewal number | 16 | high |
+| Fields filled by a local language model (checked, but not seen by a person) | 8,439 | medium |
+| Dates outside the 28-year pattern (often genuine) | 5,065 | medium |
+| Our reading and Stanford's differ, and NYPL's data did not settle it | 2,447 | medium |
+| Renewal number also used for a different registration in NYPL's Part 1 data | 1,327 | medium |
+| Renewal number recovered from a printed range or list, out of sequence | 204 | medium |
+| Stanford record with a suspect renewal number | 19 | medium |
+| Periodical/series title or owner carried over from a heading above | 61,618 | low |
+| Reading differs from NYPL's data (NYPL used, older value in notes) | 4,629 | low |
+| Stanford or NYPL record incomplete or outside the 28-year pattern | 2,354 | low |
+| Our OCR and Gutenberg's transcription differ (Gutenberg used), or the number is used in another section | 146 | low |
 
 The file is sorted high → low. Carried-over headings are usually right, but
 where the heading itself was not read the issue line inherits the previous

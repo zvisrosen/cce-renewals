@@ -48,13 +48,20 @@ it finds each renewal number, decides whether the entry uses the early
 registration number, claimant and description that belong to it. It also:
 
 * rejoins entries split across a column or page break;
-* pairs ranges of renewal numbers with lists of © dates and registration numbers;
+* pairs ranges of renewal numbers with lists of © dates and registration numbers,
+  including ranges continued as a bare list after a comma ("© 15Dec22;
+  E556992-556995, 556990-556991. R56248-56251, 56246-56247; 23Dec49"), where
+  the numbers are paired in printed order and share the renewal date and
+  claimant. 3,045 renewal numbers implied only by such ranges and lists were
+  recovered this way; 204 whose dates don't fit the numbering sequence are
+  listed for checking;
 * carries a periodical's or series' title and owner down to the issue lines
   under it (marked in `notes`; this can pick up the wrong heading where the
   heading was not read, so these rows are listed as low-priority rechecks);
 * uses the resolved values from step 2 where the OCR text differs, except that a
   printed date that fits the 28-year pattern is kept over a resolved one that
-  does not.
+  does not, and a number implied by a printed range or list is kept (the
+  resolved values list the numbers as printed, not the ranges expanded).
 
 Where the first reading of a page was incomplete, the same parser was run on the
 MinerU and PaddleOCR readings of that page and their fields used instead
@@ -64,7 +71,7 @@ filled from the MinerU reading.
 
 ## 4. Filling gaps with a local language model
 
-The 23,377 renewals still incomplete after step 3 were given to a local
+The renewals still incomplete after step 3 (23,377 at the time) were given to a local
 language model (Qwen3 14B, run in Ollama; `tools/cce_local_parse.py`), with the
 entry text, neighbouring text and the MinerU reading of the page. Its answers
 were accepted only where the rule parser had left a field empty, and only if:
@@ -79,7 +86,7 @@ were accepted only where the rule parser had left a field empty, and only if:
 * the registration number is not a misread renewal number.
 
 On a 150-renewal benchmark, values that passed these checks were wrong about
-1 time in 125. 9,258 renewals have at least one field filled this way; they are
+1 time in 125. 8,439 renewals have at least one field filled this way; they are
 marked in `notes` and listed as medium-priority rechecks.
 
 A vision model (Qwen3-VL 8B) was also tested on the page images but not used: it
@@ -89,7 +96,7 @@ too often took values from the neighbouring line.
 
 `tools/pipeline/merge_stanford.py` adds the 1950–77 book renewals from
 Stanford's Copyright Renewal Database (133,617 R numbers in the 2017 file;
-its 112,831 RE numbers are already in the Copyright Office data). 129,487 were
+its 112,831 RE numbers are already in the Copyright Office data). 129,254 were
 new and were added as they are, with Stanford's claimant text parsed into
 names and codes the same way as ours. The rest were already here and are
 handled as described in [catalog-third-series.md](catalog-third-series.md).
@@ -106,17 +113,16 @@ Distributed Proofreaders transcribed the works of art section for
 1951–77 for Project Gutenberg. `tools/pipeline/gutenberg_renewals.py` reads
 those texts with the same entry parser, and `merge_gutenberg.py` merges them:
 
-* 9,781 renewals are in both. For these the Gutenberg reading of the numbers,
+* 9,820 renewals are in both. For these the Gutenberg reading of the numbers,
   dates, title, credits and claimants is used, since it was proofread against
   the page, unless a Gutenberg date fails the 28-year or catalog-year check and
   ours passes (e.g. R92407, renewed "1992-03-27" in the transcription).
-* The two agreed on the registration number 96% of the time. In the 388
-  renewals where they differ our OCR value is kept in `notes`; spot checks
-  favour Gutenberg (our OCR had repeated J22635 down a run of consecutive Walt
-  Disney registrations that Gutenberg reads J22624, J22625 …).
-* 25 renewal numbers are in Gutenberg's art section and in another section here;
+* The two agreed on the registration number 99% of the time once ranges were
+  expanded properly. In the 118
+  renewals where they still differ our OCR value is kept in `notes`.
+* 28 renewal numbers are in Gutenberg's art section and in another section here;
   both are kept and listed for checking.
-* 3 renewals were only in Gutenberg and were added; 1,165 rechecks were cleared.
+* 3 renewals were only in Gutenberg and were added; 1,206 rechecks were cleared.
 * Gutenberg does not include the separate commercial prints and labels section,
   so about 1,960 renewals there rest on our OCR alone.
 
@@ -126,18 +132,18 @@ NYPL's cce-renewals project parsed Project Gutenberg's transcriptions of Part 1
 (books, pamphlets and contributions to periodicals) into one row per renewal
 and registration. `tools/pipeline/merge_nypl.py` merges it:
 
-* 37,347 renewals were new here, almost all class B contributions to
+* 37,300 renewals were new here, almost all class B contributions to
   periodicals (1,000–2,400 a year from 1953), which Part 1 lists and the
   periodicals sections do not.
-* 121,567 Stanford book renewals were confirmed; for 3,997 NYPL's registration
+* 121,380 Stanford book renewals were confirmed; for 3,993 NYPL's registration
   number or date was used instead (Stanford often repeats the first number of a
   range, or pairs an interim AI number's date with the later A number).
-* 588 of the 785 Stanford "Superman" and serial-story rows flagged as suspect
+* 579 of the Stanford "Superman" and serial-story rows flagged as suspect
   were confirmed by NYPL, which has 551 Superman renewals in 1974 under numbers
   that collide with nothing else; the flag was cleared for those.
-* 5,550 renewals transcribed here by OCR agreed with NYPL; for 1,083 (mostly
+* 6,017 renewals transcribed here by OCR agreed with NYPL; for 636 (mostly
   the 1950 combined volume, where our pairing of ranges was weakest) NYPL's
-  proofread reading was used. 1,109 renewal numbers are in NYPL's data for a
+  proofread reading was used. 1,327 renewal numbers are in NYPL's data for a
   registration of a different class than ours, so one source has misread the
   number; both are kept and listed.
 * Additional registrations of a renewal (an AI or AF before its A) are listed

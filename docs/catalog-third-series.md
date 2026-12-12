@@ -47,8 +47,8 @@ volumes were transcribed here, since they share those volumes with the other
 classes.
 
 Where a renewal number is in both (mostly 1950, and books listed in the class
-parts), our reading is kept and Stanford's is recorded in `notes`; 1,612 agree
-on the registration number and 2,481 do not, and the disagreements are in
+parts), our reading is kept and Stanford's is recorded in `notes`; 1,635 agree
+on the registration number and 2,691 do not, and the disagreements are in
 `rechecks.csv`. The disagreements go both ways. One case is systematic: about
 2,250 "Superman (In New York post …)" strip renewals of 1974 carry renewal
 numbers in Stanford's file that mostly belong to other works in the music,
