@@ -92,7 +92,12 @@ titles but unreliable numbers on this degraded scan (about 40% of its renewal
 numbers belong to renewals printed elsewhere, and some repeat on a page), so it
 was used only for titles, credits and claimant text, and only where its entry
 matched a Google-read row by renewal number and registration number or ©
-date (212 rows; `titles_from_reread.py`).
+date (212 rows; `titles_from_reread.py`). The four readings of these pages
+(Google, tesseract, LightOn 4B and GLM-OCR) were then compared field by field
+(`vote_readers.py`): a value at least two readers agree on is used. On this
+scan they seldom agree on registration numbers (LightOn matches Google's in
+about a quarter of the entries both read), so only 33 rows were confirmed this
+way and 53 corrected; the rest remain listed for checking against the page.
 All are listed in `data/pages_to_review.csv` with what was found.
 
 Six pages that were still empty and turned out to have entries (dense
