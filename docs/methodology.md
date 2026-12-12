@@ -97,12 +97,15 @@ date (212 rows; `titles_from_reread.py`). The four readings of these pages
 (`vote_readers.py`): a value at least two readers agree on is used. On this
 scan they seldom agree on registration numbers (LightOn matches Google's in
 about a quarter of the entries both read), so only 33 rows were confirmed this
-way and 53 corrected. The four worst pages (2616, 2624, 2628, 2632) were then
-read from the page images by Claude Sonnet (`merge_vision_reads.py`,
-`add_vision_new.py`): its value for a field is used when another reading
+way and 53 corrected. All 17 pages were then read from the page images by Claude Sonnet
+(`merge_vision_reads.py`, `add_vision_new.py`; its transcriptions are in
+`data/vision_reads/`): its value for a field is used when another reading
 agrees with it, or when the field was empty and the value passes the date
-checks. 104 rows were confirmed this way, 6 renewals Google's OCR had missed
-were added, and the incomplete rows on those pages fell from 153 to 29.
+checks. 290 rows were confirmed this way, 19 renewals Google's OCR had missed
+were added, and the rows still incomplete fell from 464 to 137. Sonnet marked
+digits it could not read with "?"; where only one missing renewal number fits
+such a pattern and its date, that number was used, otherwise the entry was
+left out (about 140).
 All are listed in `data/pages_to_review.csv` with what was found.
 
 Six pages that were still empty and turned out to have entries (dense

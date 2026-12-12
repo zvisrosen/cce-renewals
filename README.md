@@ -63,7 +63,7 @@ the Copyright Office to search its records (see Copyright Office Circular 22,
 
 | | |
 |---|---|
-| Renewals | 662,953 distinct renewal numbers: 496,386 transcribed here or from Gutenberg, 129,272 book renewals from Stanford, 37,295 contributions to periodicals and other Part 1 renewals from NYPL |
+| Renewals | 662,972 distinct renewal numbers: 496,386 transcribed here or from Gutenberg, 129,272 book renewals from Stanford, 37,295 contributions to periodicals and other Part 1 renewals from NYPL |
 | Fully parsed (transcribed here) | 477,227 (96.1%): renewal date, registration number, copyright date and claimant all present |
 | Partly parsed | 17,651 |
 | Number only | 1,374 (the renewal number is known but its entry text is not) |
@@ -128,7 +128,7 @@ to the page image:
 | Periodical/series title or owner carried over from a heading above | 61,618 | low |
 | Reading differs from NYPL's data (NYPL used, older value in notes) | 4,638 | low |
 | Stanford or NYPL record incomplete or outside the 28-year pattern | 2,354 | low |
-| From HathiTrust's copy of the 1971 music pages (Google OCR): incomplete / complete but title word order unchecked | 464 / 184 | medium / low |
+| From HathiTrust's copy of the 1971 music pages: incomplete / complete but not every number matched by a second reading | 137 / 302 | medium / low |
 | Our OCR and Gutenberg's transcription differ (Gutenberg used), or the number is used in another section | 157 | low |
 
 The file is sorted high → low. Carried-over headings are usually right, but
