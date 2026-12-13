@@ -169,8 +169,19 @@ strict check (a registration among those of nearby © dates, a renewal date
 within three days of its neighbours in the numbering). A second pass, with the
 pages that had failed to copy and with two parser fixes (in the 1973-77 layout a
 bare "R619057." line heads each entry and was being read as an empty entry; "E0"
-read for "EU"), checked or filled 325 more. 908 still have borrowed fields;
-`pages_borrowed.csv` lists their pages.
+read for "EU"), checked or filled 325 more. Twelve of the densest pages were
+then transcribed by Claude Sonnet from crops of the page image (one column at a
+time), which checked or filled 181 more. 727 still have borrowed fields. About
+half of these numbers are printed in none of the readings we have: their
+numbers came from lists or other sources, and their pages could not be found
+from the numbering (before 1973 the catalog is in title or claimant order, and
+periodicals always are). `pages_borrowed.csv` lists the pages that could be
+located and have not yet been read.
+
+Headings of periodicals had also picked up the page's running head and the
+one-line "X. Consult Copyright Office." cross-references printed above the real
+heading; `clean_headings.py` keeps only what follows the last of them (3,698
+rows).
 
 The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not

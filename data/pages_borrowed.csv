@@ -1,237 +1,30 @@
 batch,catalog_year,half,class,printed_page,image_folder,scan_leaf,count,renewals
-1,1977,JanJun,music,2754,1977_JanJun_music_1977musicjanjune33152libr,n1433,72,R662542 R662544 R662571 R662611 R662613 R662616 R662618 R662619 R662620 R662621 R662625 R662626 R662627 R662628 R662629 R662630 R662631 R662638 R662639 R662640 R662641 R662642 R662643 R662644 R662645 R662646 R662647 R662648 R662649 R662650 R662660 R662675 R662680 R662681 R662682 R662683 R662685 R662686 R662687 R662688 R662689 R662690 R662691 R662692 R662693 R662694 R662696 R662697 R662698 R662699 R662700 R662701 R662702 R662703 R662719 R662720 R662721 R662722 R662724 R662725 R662726 R662788 R662789 R662790 R662791 R662792 R662793 R662794 R662795 R662796 R662797 R662798
-1,1974,Year,periodicals,469,Periodicals-1974,pdf p11,52,R572827 R572828 R572829 R572830 R572831 R572832 R572833 R572834 R572835 R572836 R572837 R572838 R572839 R572840 R572841 R572845 R572846 R572847 R572848 R572849 R572850 R572851 R572852 R572853 R572854 R572872 R572883 R572884 R572885 R572886 R572887 R572888 R572889 R572890 R572891 R572892 R572893 R572894 R572895 R572896 R572897 R572898 R572899 R572900 R572901 R572902 R572903 R572908 R572909 R572910 R572914 R572932
-1,1975,Year,periodicals,486,Periodicals-1975,pdf p44,51,R595416 R596128 R596129 R596130 R596131 R596133 R596134 R596135 R596136 R596137 R596138 R596139 R596140 R596142 R596143 R596144 R596145 R596147 R596149 R596150 R596151 R596152 R597266 R597507 R597508 R597509 R597510 R597511 R597512 R597513 R597514 R597515 R597516 R599306 R602205 R604370 R606530 R606541 R610909 R610914 R612745 R614420 R614421 R614422 R614423 R614989 R614990 R615869 R618264 R619780 R619783
-1,1977,JulDec,music,3202,1977_JulDec_music_1977musicjulydec33152libr,n1673,40,R680700 R680701 R680711 R680712 R680713 R680714 R680715 R680716 R680719 R680720 R680721 R680722 R680723 R680724 R680725 R680726 R680727 R680728 R680729 R680730 R680731 R680732 R680733 R680734 R680735 R680736 R680737 R680738 R680739 R680740 R680742 R680743 R680744 R680745 R680746 R680748 R680749 R680750 R680751 R680752
-1,1966,JulDec,art,260,Art-1966JulDec,pdf p4,33,R395360 R395361 R395362 R395363 R395364 R395365 R395366 R395367 R395368 R395369 R395370 R395371 R395372 R395373 R395374 R395375 R395376 R395409 R395410 R395411 R395412 R395413 R395414 R395415 R395416 R395417 R395418 R395419 R395420 R395421 R395422 R395423 R395424
-1,1976,JanJun,maps,49,Maps-1976JanJun,pdf p3,28,R622546 R622547 R622548 R622549 R622550 R622551 R622552 R622553 R622578 R622579 R622580 R622581 R622582 R622583 R622584 R622585 R622586 R622662 R622663 R622664 R622665 R622670 R622711 R622712 R622713 R622714 R622716 R622717
-1,1966,JanJun,music,788,1966_JanJun_music_catalogofco1966320512libr,n805,26,R378054 R378312 R378796 R379405 R379601 R381129 R381673 R382162 R382163 R382581 R382715 R382780 R383301 R383351 R383789 R384210 R384897 R384898 R385943 R385971 R385995 R386364 R386994 R387102 R387247 R387561
-1,1975,Year,periodicals,479,Periodicals-1975,pdf p37,25,R594462 R594463 R597693 R597727 R597744 R598962 R602199 R603022 R603023 R605905 R607120 R607122 R607462 R608792 R611746 R611747 R611749 R611750 R611751 R612753 R613764 R613987 R613988 R615872 R617105
-1,1975,Year,periodicals,470,Periodicals-1975,pdf p28,25,R597678 R597681 R597689 R597694 R597703 R597707 R597726 R597743 R597747 R597758 R610412 R610414 R610739 R610742 R610747 R610750 R610759 R610762 R610765 R610766 R610767 R613278 R614639 R614655 R616908
-1,1975,Year,periodicals,469,Periodicals-1975,pdf p27,25,R598358 R598359 R598360 R598372 R598373 R598387 R600064 R600073 R600074 R602307 R602311 R602319 R603191 R603192 R603198 R604130 R604134 R611649 R616991 R616992 R616993 R616994 R616995 R616996 R616997
-1,1971,Year,drama,194,Drama-1971,pdf p15,23,R511523 R511524 R511526 R511527 R511529 R511531 R511532 R511540 R511549 R511551 R511552 R511553 R511554 R511555 R511556 R511558 R511559 R511561 R511563 R511564 R511565 R511566 R511567
-1,1948,Year,music,28,1948_Year_14B_music_catalogofcopyrig3214libr,n39,22,R25797 R25887 R26347 R26825 R27004 R27164 R27248 R29288 R29362 R29749 R30889 R31591 R32400 R32764 R32933 R33004 R33184 R33873 R34180 R34550 R34670 R35144
-1,1957,JulDec,periodicals,366,1957_JulDec_periodicals_catalogofcopyrig3112libr,n391,15,R202517 R202518 R202519 R202520 R202521 R202522 R202523 R202524 R202525 R202526 R202527 R202528 R202529 R202530 R202531
-1,1975,Year,periodicals,467,Periodicals-1975,pdf p25,15,R595391 R595395 R595507 R596850 R598898 R602089 R604872 R608377 R608379 R608380 R608384 R612118 R612316 R620991 R620992
-1,1975,JulDec,music,2408,1975_juldec_music,n1249,15,R617648 R617649 R617709 R617710 R617711 R617712 R617718 R617719 R617720 R617721 R617737 R617738 R617739 R617740 R617767
-1,1955,JanJun,periodicals,171,1955_JanJun_periodicals_catalogofcopyrig392libr,n184,14,R146071 R146072 R146073 R146074 R146075 R146077 R146078 R146080 R146081 R146082 R146083 R146084 R146085 R146086
-1,1975,JulDec,music,2423,1975_juldec_music,n1264,14,R619863 R619929 R619930 R619931 R619932 R619933 R619934 R619936 R619937 R619940 R619941 R619942 R619943 R619963
-1,1976,Year,drama,168,Drama-1976,pdf p17,14,R665742 R665743 R665744 R665745 R665746 R665747 R665748 R665749 R665750 R665751 R665754 R665755 R665756 R665757
-1,1975,JulDec,music,2431,1975_juldec_music,n1272,13,R621079 R621080 R621081 R621082 R621083 R621084 R621085 R621086 R621165 R621166 R621167 R621168 R621169
-1,1953,JulDec,prints,317,ComPrints-1953JulDec,pdf p1,10,R114522 R114923 R115203 R116538 R116539 R116540 R118721 R118722 R119205 R122797
-1,1975,Year,periodicals,453,Periodicals-1975,pdf p11,9,R618338 R618502 R620734 R620749 R620906 R620908 R620909 R620913 R620914
-1,1976,JulDec,music,2637,1976_JulDec_music_catalogofcopyrig33052libr,n1366,9,R647443 R647444 R647445 R647446 R647447 R647452 R647454 R647455 R647456
-1,1975,Year,periodicals,468,Periodicals-1975,pdf p26,8,R596051 R597230 R597232 R604404 R604405 R604406 R604407 R606540
-1,1955,JanJun,periodicals,170,1955_JanJun_periodicals_catalogofcopyrig392libr,n183,6,R146105 R146106 R146107 R146108 R146110 R146111
-1,1961,JulDec,periodicals,390,1961_JulDec_periodicals_catalogofcopyrig3152libr,n417,5,R280943 R280945 R280946 R280947 R280949
-1,1975,Year,periodicals,449,Periodicals-1975,pdf p7,5,R596078 R596079 R596080 R597699 R615080
-1,1975,Year,periodicals,462,Periodicals-1975,pdf p20,5,R600083 R602316 R605008 R608051 R608083
-1,1952,Year,periodicals,290,1952_Year_periodicals_catalogofcopyrig362libr,n303,4,R98447 R98448 R98449 R98451
-1,1968,JulDec,prints,103,ComPrints-1968JulDec,pdf p1,4,R446101 R446102 R446103 R451138
-1,1973,Year,periodicals,464,1973_Year_periodicals_catalogofcopy19733272libr,n481,4,R565428 R565436 R565437 R565439
-1,1975,Year,periodicals,481,Periodicals-1975,pdf p39,4,R595313 R597683 R608108 R618265
-1,1975,Year,periodicals,459,Periodicals-1975,pdf p17,4,R598382 R602310 R603430 R614071
-1,1975,Year,periodicals,464,Periodicals-1975,pdf p22,4,R618453 R618486 R618514 R618580
-1,1975,JulDec,music,2434,1975_juldec_music,n1275,4,R621703 R621706 R621707 R621717
-1,1976,JanJun,periodicals,380,1976_JanJun_periodicals_catalogofcopyrig3302libr,n397,4,R625407 R625408 R625412 R625414
-1,1977,JulDec,periodicals,431,1977_JulDec_periodicals_1977periodicalsj3312libr,n1008,4,R676687 R676690 R676699 R678726
-1,1977,JulDec,film,281,1977_JulDec_film_1977motionpictur3311213libr,n444,4,R678506 R678508 R679160 R679167
-1,1977,JulDec,periodicals,464,1977_JulDec_periodicals_1977periodicalsj3312libr,n1041,4,R681046 R681047 R681048 R684892
-1,1949,Year,maps,86,1949_Year_14A_nonmusic_catalogofcopyri3314libr,n97,3,R51410 R51414 R51416
-1,1950,Year,nonmusic,52,1950_Year_14A_nonmusic_catalogofcopyri3414libr,n65,3,R57399 R57400 R57401
-1,1953,JanJun,music,39,1953_JanJun_music_catalogofcopyrig375libr,n52,3,R107432 R111645 R111649
-1,1957,JulDec,prints,,ComPrints-1957JulDec,pdf p1,3,R199145 R199149 R199743
-1,1975,Year,periodicals,477,Periodicals-1975,pdf p35,3,R596977 R600410 R621088
-1,1975,JulDec,music,2439,1975_juldec_music,n1280,3,R622235 R622237 R622238
-1,1977,JulDec,periodicals,481,1977_JulDec_periodicals_1977periodicalsj3312libr,n1058,3,R667168 R668421 R684352
-1,1977,JulDec,music,3094,1977_JulDec_music_1977musicjulydec33152libr,n1565,3,R669492 R669502 R669504
-1,1977,JulDec,periodicals,486,1977_JulDec_periodicals_1977periodicalsj3312libr,n1063,3,R673194 R683409 R683982
-1,1977,JulDec,periodicals,432,1977_JulDec_periodicals_1977periodicalsj3312libr,n1009,3,R678389 R683052 R684879
-1,1977,JulDec,periodicals,469,1977_JulDec_periodicals_1977periodicalsj3312libr,n1046,3,R679715 R685187 R685444
-1,1977,JulDec,music,3218,1977_JulDec_music_1977musicjulydec33152libr,n1689,3,R682245 R682246 R682249
-1,1947,Year,music,131,1947_Year_14B_music_catalogofcopyri3114libr,n140,2,R22418 R23321
-1,1949,Year,music,159,1949_Year_14B_music_catalogofcopyrig3314libr,n170,2,R49380 R51686
-1,1949,Year,maps,85,1949_Year_14A_nonmusic_catalogofcopyri3314libr,n96,2,R51411 R51415
-1,1950,Year,nonmusic,108,1950_Year_14A_nonmusic_catalogofcopyri3414libr,n121,2,R68327 R68328
-1,1962,JanJun,periodicals,205,1962_JanJun_periodicals_catalogofcopyrig3162libr,n222,2,R295207 R295208
-1,1966,JanJun,music,806,1966_JanJun_music_catalogofco1966320512libr,n823,2,R379008 R379009
-1,1969,JanJun,maps,30,Maps-1969JanJun,pdf p2,2,R453499 R459806
-1,1970,Year,drama,166,Drama-1970,pdf p5,2,R485824 R486935
-1,1970,Year,drama,175,Drama-1970,pdf p14,2,R489259 R492859
-1,1973,Year,periodicals,445,1973_Year_periodicals_catalogofcopy19733272libr,n462,2,R54169 R564326
-1,1973,JulDec,music,2830,1973_JulDec_music_catalogofcop197332751lib,n1121,2,R565163 R565192
-1,1974,JulDec,music,4850,1974_JulDec_music_catalogofcopyrig32852lib,n1261,2,R592894 R592896
-1,1975,Year,music,483,Periodicals-1975,pdf p41,2,R596870 R604380
-1,1975,JanJun,music,2401,1975_JanJun_music_catalogofcopyrig32952library,n1212,2,R597405 R597406
-1,1975,Year,periodicals,478,Periodicals-1975,pdf p36,2,R598368 R610626
-1,1975,Year,periodicals,448,Periodicals-1975,pdf p6,2,R600061 R619353
-1,1975,Year,periodicals,450,Periodicals-1975,pdf p8,2,R604825 R621320
-1,1975,Year,periodicals,463,Periodicals-1975,pdf p21,2,R611207 R616487
-1,1975,JulDec,drama,166,1975_JulDec_drama_catalogofcopyrig32934libr,n371,2,R616982 R618962
-1,1975,JulDec,music,2437,1975_juldec_music,n1278,2,R622099 R622102
-1,1976,JulDec,music,2605,1976_JulDec_music_catalogofcopyrig33052libr,n1334,2,R643858 R643866
-1,1976,JulDec,music,2611,1976_JulDec_music_catalogofcopyrig33052libr,n1340,2,R644835 R644838
-1,1976,Year,drama,167,Drama-1976,pdf p16,2,R665740 R665741
-1,1977,JanJun,music,2645,1977_JanJun_music_1977musicjanjune33152libr,n1324,2,R651515 R651532
-1,1977,JanJun,music,2714,1977_JanJun_music_1977musicjanjune33152libr,n1393,2,R656625 R698637
-1,1977,JulDec,music,3153,1977_JulDec_music_1977musicjulydec33152libr,n1624,2,R675443 R675444
-1,1977,JulDec,periodicals,465,1977_JulDec_periodicals_1977periodicalsj3312libr,n1042,2,R678826 R678845
-1,1977,JulDec,music,3194,1977_JulDec_music_1977musicjulydec33152libr,n1665,2,R679690 R679691
-1,1977,JulDec,periodicals,433,1977_JulDec_periodicals_1977periodicalsj3312libr,n1010,2,R683106 R684669
-1,1947,Year,music,40,1947_Year_14B_music_catalogofcopyri3114libr,n49,1,R9194
-1,1947,Year,nonmusic,3,1947_Year_14A_nonmusic_catalogofcopyrig3114libr,n14,1,R13380
-1,1947,Year,music,20,1947_Year_14B_music_catalogofcopyri3114libr,n29,1,R13845
-1,1947,Year,periodicals,49,1947_Year_14B_music_catalogofcopyri3114libr,n58,1,R14132
-1,1947,Year,music,53,1947_Year_14B_music_catalogofcopyri3114libr,n62,1,R16909
-1,1947,Year,music,15,1947_Year_14B_music_catalogofcopyri3114libr,n24,1,R19822
-1,1947,Year,music,132,1947_Year_14B_music_catalogofcopyri3114libr,n141,1,R22482
-1,1947,Year,nonmusic,40,1947_Year_14A_nonmusic_catalogofcopyrig3114libr,n51,1,R22561
-1,1947,Year,music,173,1947_Year_14B_music_catalogofcopyri3114libr,n182,1,R472324
-1,1948,Year,music,29,1948_Year_14B_music_catalogofcopyrig3214libr,n40,1,R29189
-1,1948,Year,music,101,1948_Year_14B_music_catalogofcopyrig3214libr,n112,1,R31414
-1,1948,Year,music,181,1948_Year_14B_music_catalogofcopyrig3214libr,n192,1,R37032
-1,1949,Year,film,15,1949_Year_14A_nonmusic_catalogofcopyri3314libr,n26,1,R41422
-1,1949,Year,music,65,1949_Year_14B_music_catalogofcopyrig3314libr,n76,1,R42883
-1,1949,Year,music,121,1949_Year_14B_music_catalogofcopyrig3314libr,n132,1,R49406
-1,1949,Year,music,158,1949_Year_14B_music_catalogofcopyrig3314libr,n169,1,R50060
+1,1977,JanJun,music,2755,1977_JanJun_music_1977musicjanjune33152libr,n1434,32,R662542 R662544 R662675 R662680 R662681 R662682 R662683 R662685 R662686 R662687 R662688 R662689 R662690 R662691 R662692 R662693 R662694 R662696 R662697 R662698 R662699 R662700 R662701 R662702 R662703 R662719 R662720 R662721 R662722 R662724 R662725 R662726
+1,1977,JanJun,music,2756,1977_JanJun_music_1977musicjanjune33152libr,n1435,31,R662571 R662675 R662680 R662681 R662682 R662683 R662685 R662686 R662687 R662688 R662689 R662690 R662691 R662692 R662693 R662694 R662696 R662697 R662698 R662699 R662700 R662701 R662702 R662703 R662719 R662720 R662721 R662722 R662724 R662725 R662726
+1,1975,JulDec,music,2430,1975_juldec_music,n1271,13,R621079 R621080 R621081 R621082 R621083 R621084 R621085 R621086 R621165 R621166 R621167 R621168 R621169
+1,1976,JulDec,music,2638,1976_JulDec_music_catalogofcopyrig33052libr,n1367,3,R647454 R647455 R647456
+1,1977,JulDec,periodicals,477,1977_JulDec_periodicals_1977periodicalsj3312libr,n1054,2,R667168 R668421
+1,1976,JanJun,maps,48,Maps-1976JanJun,pdf p2,1,R622496
+1,1976,Year,drama,152,Drama-1976,pdf p1,1,R624544
+1,1976,JanJun,music,2460,1976_JanJun_music_catalogofcopyrig33052library,n1239,1,R627031
+1,1976,JanJun,drama,158,1976_JanJun_drama_catalogofcopyrig33034libr,n175,1,R632411
+1,1976,JulDec,music,2574,1976_JulDec_music_catalogofcopyrig33052libr,n1303,1,R639980
+1,1976,JulDec,music,2622,1976_JulDec_music_catalogofcopyrig33052libr,n1351,1,R646284
+1,1977,JanJun,film,123,1977_JanJun_film_1977motionpictur3311213libr,n140,1,R653590
+1,1977,JanJun,music,2696,1977_JanJun_music_1977musicjanjune33152libr,n1375,1,R656625
+1,1977,JulDec,periodicals,470,1977_JulDec_periodicals_1977periodicalsj3312libr,n1047,1,R665114
+1,1977,JulDec,periodicals,473,1977_JulDec_periodicals_1977periodicalsj3312libr,n1050,1,R665562
+1,1977,JulDec,periodicals,483,1977_JulDec_periodicals_1977periodicalsj3312libr,n1060,1,R673194
+1,1977,JulDec,music,3130,1977_JulDec_music_1977musicjulydec33152libr,n1601,1,R673411
+1,1977,JulDec,periodicals,493,1977_JulDec_periodicals_1977periodicalsj3312libr,n1070,1,R683937
+1,1974,JanJun,music,2393,1974_JanJun_music_catalogofcopyrig32852libr,n1260,1,R575326
+1,1974,JulDec,music,4764,1974_JulDec_music_catalogofcopyrig32852lib,n1175,1,R583749
+1,1974,Year,prints,195,1974_Year_prints_catalogofcopyri32811li,n212,1,R591158
+1,1968,JulDec,music,2369,1968_JulDec_music_catalogofco1968322512libr,n866,1,R446529
+1,1947,Year,music,24,1947_Year_14B_music_catalogofcopyri3114libr,n33,1,R13845
+1,1962,JanJun,music,604,1962_JanJun_music_catalogofcopyrig3165lib,n623,1,R291645
 1,1949,Year,periodicals,82,1949_Year_14A_nonmusic_catalogofcopyri3314libr,n93,1,R52935
-1,1949,Year,music,126,1949_Year_14B_music_catalogofcopyrig3314libr,n137,1,R53134
-1,1949,Year,music,111,1949_Year_14B_music_catalogofcopyrig3314libr,n122,1,R54464
-1,1950,JanJun,music,55,1950_JanJun_14B_music_catalogofcopyrig3414libr,n66,1,R56201
-1,1950,JanJun,music,2,1950_JanJun_14B_music_catalogofcopyrig3414libr,n13,1,R57551
-2,1950,JanJun,music,38,1950_JanJun_14B_music_catalogofcopyrig3414libr,n49,1,R60488
-2,1950,Year,music,111,1950_Year_14B_music_catalogofcopyrig3414libr,n130,1,R64250
-2,1950,Year,music,137,1950_Year_14B_music_catalogofcopyrig3414libr,n156,1,R66987
-2,1950,Year,music,96,1950_Year_14B_music_catalogofcopyrig3414libr,n115,1,R70590
-2,1951,JulDec,drama,165,Drama-1951JulDec,pdf p3,1,R82887
-2,1952,JanJun,drama,,Drama-1952JanJun,pdf p8,1,R89886
-2,1952,JulDec,music,174,1952_JulDec_music_catalogofcopyrig365libr,n197,1,R103230
-2,1953,JanJun,music,47,1953_JanJun_music_catalogofcopyrig375libr,n60,1,R109643
-2,1953,JanJun,music,43,1953_JanJun_music_catalogofcopyrig375libr,n56,1,R111077
-2,1953,JulDec,periodicals,347,1953_JulDec_periodicals_catalogofcopyrig372libr,n370,1,R702067
-2,1955,JanJun,art,164,1955_JanJun_art_catalogofcopyrig39711libr,n179,1,R142882
-2,1955,JulDec,music,46,1955_JulDec_music_catalogofcopyrig395libr,n59,1,R145910
-2,1955,JanJun,maps,68,1955_JanJun_maps_catalogofcopyrig396libr,n83,1,R146109
-2,1955,JulDec,music,108,1955_JulDec_music_catalogofcopyrig395libr,n121,1,R157114
-2,1955,JulDec,periodicals,324,1955_JulDec_periodicals_catalogofcopyrig392libr,n349,1,R157348
-2,1955,JulDec,music,107,1955_JulDec_music_catalogofcopyrig395libr,n120,1,R159616
-2,1956,JanJun,music,28,1956_JanJun_music_catalogofcopyrig3105libr,n41,1,R167378
-2,1956,Year,music,166,1956_Year_music_catalogofcopyrig3105libr,n189,1,R178951
-2,1957,JulDec,music,1677,1957_JulDec_music_catalogofcopyrig3115libr,n662,1,R197280
-2,1958,JanJun,music,764,1958_JanJun_music_catalogofcopyrig3125lib,n781,1,R211119
-2,1958,JanJun,maps,31,1958_JanJun_maps_catalogofcopyrig3126libr,n44,1,R216736
-2,1958,JulDec,drama,114,1958_JulDec_drama_catalogofcopyrig31234libr,n145,1,R217243
-2,1958,JulDec,music,1754,1958_JulDec_music_catalogofcopyrig3125libr,n617,1,R222232
-2,1958,JulDec,music,1746,1958_JulDec_music_catalogofcopyrig3125libr,n609,1,R222271
-2,1958,JulDec,music,1743,1958_JulDec_music_catalogofcopyrig3125libr,n606,1,R222288
-2,1958,JulDec,music,1776,1958_JulDec_music_catalogofcopyrig3125libr,n639,1,R222328
-2,1958,JulDec,music,1796,1958_JulDec_music_catalogofcopyrig3125libr,n659,1,R223843
-2,1959,JanJun,film,45,1959_JanJun_film_catalogofcopyrig3131213li,n58,1,R234694
-2,1959,JulDec,music,1721,1959_JulDec_music_catalogofcopyrig3135libr,n616,1,R239674
-2,1959,JulDec,music,1714,1959_JulDec_music_catalogofcopyrig3135libr,n609,1,R240976
-2,1959,JulDec,drama,98,Drama-1959JulDec,pdf p4,1,R242468
-2,1961,JanJun,music,678,1961_JanJun_music_catalogofcopyrig3155lib,n691,1,R273984
-2,1961,JulDec,music,1676,1961_JulDec_music_catalogofcopyrig3155libr,n625,1,R278784
-2,1962,JanJun,music,602,1962_JanJun_music_catalogofcopyrig3165lib,n621,1,R291645
-2,1962,JanJun,music,685,1962_JanJun_music_catalogofcopyrig3165lib,n706,1,R292922
-2,1962,JanJun,music,685,1962_JanJun_music_catalogofcopyrig3165lib,n704,1,R292923
-2,1963,JanJun,periodicals,198,1963_JanJun_periodicals_catalogofcopyrig3172libr,n215,1,R312028
-2,1963,JanJun,music,755,1963_JanJun_music_catalogofcopyrig3175lib,n774,1,R313468
-2,1963,JanJun,prints,1976,1963_JanJun_prints_catalogofcopyrig31711libr,n87,1,R317663
-2,1963,JulDec,film,124,1963_JulDec_film_catalogofcopyr3171213libr,n153,1,R326835
-2,1964,JanJun,film,63,1964_JanJun_film_catalogofc19643181213libr,n78,1,R339808
-2,1966,JanJun,music,787,1966_JanJun_music_catalogofco1966320512libr,n804,1,R387340
-2,1966,JanJun,music,814,1966_JanJun_music_catalogofco1966320512libr,n831,1,R389046
-2,1966,JulDec,music,2181,1966_JulDec_music_catalogofco1966320512lib,n716,1,R395959
-2,1967,JanJun,music,848,1967_JanJun_music_catalogofco1967321512lib,n865,1,R405544
-2,1967,Year,periodicals,401,1967_Year_periodicals_catalogofcopy19673212libr,n418,1,R411781
-2,1967,JulDec,music,2388,1967_JulDec_music_catalogofco1967321512libr,n849,1,R422225
-2,1968,JulDec,music,2343,1968_JulDec_music_catalogofco1968322512libr,n840,1,R444592
-2,1968,Year,periodicals,391,1968_Year_periodicals_catalogofcopy19683222libr,n408,1,R445265
-2,1968,JulDec,music,2364,1968_JulDec_music_catalogofco1968322512libr,n861,1,R446449
-2,1968,JulDec,music,2373,1968_JulDec_music_catalogofco1968322512libr,n870,1,R446526
-2,1968,JulDec,music,2354,1968_JulDec_music_catalogofco1968322512libr,n851,1,R446529
-2,1969,JulDec,music,2280,1969_JulDec_music_catalogofco1969323512libr,n809,1,R471851
-2,1970,Year,periodicals,409,1970_Year_periodicals_catalogofcopy19703242libr,n426,1,R476777
-2,1970,Year,periodicals,408,1970_Year_periodicals_catalogofcopy19703242libr,n425,1,R477658
-2,1970,Year,periodicals,400,1970_Year_periodicals_catalogofcopy19703242libr,n417,1,R481060
-2,1970,Year,drama,167,Drama-1970,pdf p6,1,R481089
-2,1970,Year,periodicals,436,1970_Year_periodicals_catalogofcopy19703242libr,n453,1,R482069
-2,1970,Year,drama,162,Drama-1970,pdf p1,1,R482752
-2,1970,JanJun,music,903,1970_JanJun_music_catalogofco1970324512lib,n920,1,R485306
-2,1970,Year,drama,174,Drama-1970,pdf p13,1,R492098
-2,1970,Year,periodicals,431,1970_Year_periodicals_catalogofcopy19703242libr,n448,1,R494092
-2,1970,JulDec,music,2524,1970_JulDec_music_catalogofco1970324512libr,n875,1,R496221
-2,1971,Year,drama,186,Drama-1971,pdf p7,1,R498540
-2,1971,Year,drama,184,Drama-1971,pdf p5,1,R499653
-2,1971,Year,drama,185,Drama-1971,pdf p6,1,R501353
-2,1971,Year,drama,191,Drama-1971,pdf p12,1,R511899
-2,1971,Year,drama,193,Drama-1971,pdf p14,1,R513112
-2,1971,JulDec,music,2662,1971_JulDec_music_catalogofco1971325512lib,n979,1,R516971
-2,1972,JanJun,music,994,1972_JanJun_music_catalogofco1972326512unse,n1011,1,R531080
-2,1973,JanJun,music,924,1973_JanJun_music_catalogofco1973327512libr,n943,1,R546862
-2,1973,JulDec,music,2791,1973_JulDec_music_catalogofcop197332751lib,n1082,1,R560698
-2,1973,Year,periodicals,459,1973_Year_periodicals_catalogofcopy19733272libr,n476,1,R565298
-2,1974,JanJun,music,2370,1974_JanJun_music_catalogofcopyrig32852libr,n1237,1,R575326
-2,1974,JanJun,drama,152,Drama-1974JanJun,pdf p9,1,R575669
-2,1974,Year,periodicals,471,1974_Year_periodicals_catalogofcopyrig3282libr,n488,1,R580835
-2,1974,Year,periodicals,489,Periodicals-1974,pdf p31,1,R580991
-2,1974,JulDec,music,4763,1974_JulDec_music_catalogofcopyrig32852lib,n1174,1,R583749
-2,1974,Year,periodicals,490,1974_Year_periodicals_catalogofcopyrig3282libr,n507,1,R587581
-2,1974,Year,periodicals,506,Periodicals-1974,pdf p48,1,R588333
-2,1974,Year,prints,196,1974_Year_prints_catalogofcopyri32811li,n213,1,R591158
-2,1975,JanJun,music,2420,1975_JanJun_music_catalogofcopyrig32952library,n1231,1,R599641
-2,1975,Year,periodicals,466,Periodicals-1975,pdf p24,1,R600694
-2,1975,JanJun,music,2472,1975_JanJun_music_catalogofcopyrig32952library,n1283,1,R605060
-2,1975,Year,periodicals,489,Periodicals-1975,pdf p47,1,R608075
-2,1975,JulDec,music,2326,1975_juldec_music,n1167,1,R608982
-2,1975,JulDec,drama,161,1975_JulDec_drama_catalogofcopyrig32934libr,n366,1,R610958
-2,1975,JulDec,music,2360,1975_juldec_music,n1201,1,R612362
-2,1975,JulDec,drama,162,Drama-1975JulDec,pdf p4,1,R615132
-2,1975,JulDec,music,2389,1975_juldec_music,n1230,1,R615644
-2,1975,Year,periodicals,471,Periodicals-1975,pdf p29,1,R616018
-2,1975,JulDec,music,2399,1975_juldec_music,n1240,1,R616450
-2,1975,Year,periodicals,476,Periodicals-1975,pdf p34,1,R617420
-2,1975,JulDec,music,2414,1975_juldec_music,n1255,1,R618867
-2,1975,JulDec,music,2422,1975_juldec_music,n1263,1,R619862
-2,1975,JulDec,music,2425,1975_juldec_music,n1266,1,R620118
-2,1975,JulDec,music,2428,1975_juldec_music,n1269,1,R620472
-2,1975,Year,periodicals,465,Periodicals-1975,pdf p23,1,R621318
-2,1975,JulDec,music,2433,1975_juldec_music,n1274,1,R621618
-2,1976,JulDec,music,2559,1976_JulDec_music_catalogofcopyrig33052libr,n1288,1,R6381
-3,1976,JanJun,maps,47,Maps-1976JanJun,pdf p1,1,R622496
-3,1976,Year,drama,153,Drama-1976,pdf p2,1,R624544
-3,1976,JanJun,music,2458,1976_JanJun_music_catalogofcopyrig33052library,n1237,1,R627031
-3,1976,JanJun,periodicals,377,1976_JanJun_periodicals_catalogofcopyrig3302libr,n394,1,R629898
-3,1976,JanJun,periodicals,376,1976_JanJun_periodicals_catalogofcopyrig3302libr,n393,1,R631194
-3,1976,JanJun,music,2515,1976_JanJun_music_catalogofcopyrig33052library,n1294,1,R632253
-3,1976,JanJun,drama,157,1976_JanJun_drama_catalogofcopyrig33034libr,n174,1,R632411
-3,1976,JulDec,music,2548,1976_JulDec_music_catalogofcopyrig33052libr,n1277,1,R637034
-3,1976,JulDec,maps,60,Maps-1976JulDec,pdf p7,1,R639102
-3,1976,JulDec,music,2573,1976_JulDec_music_catalogofcopyrig33052libr,n1302,1,R639980
-3,1976,JulDec,periodicals,413,1976_JulDec_periodicals_catalogofcopyrig3302libr,n928,1,R641594
-3,1976,JulDec,music,2613,1976_JulDec_music_catalogofcopyrig33052libr,n1342,1,R644942
-3,1976,JulDec,music,2646,1976_JulDec_music_catalogofcopyrig33052libr,n1375,1,R646284
-3,1976,JulDec,music,2657,1976_JulDec_music_catalogofcopyrig33052libr,n1386,1,R649268
-3,1977,Year,drama,162,Drama-1977,pdf p1,1,R650513
-3,1977,JanJun,music,2638,1977_JanJun_music_1977musicjanjune33152libr,n1317,1,R650862
-3,1977,JanJun,film,128,1977_JanJun_film_1977motionpictur3311213libr,n145,1,R653590
-3,1977,JulDec,art,1977,Art-1977JulDec,pdf p1,1,R656132
-3,1977,JanJun,periodicals,440,1977_JanJun_periodicals_1977periodicalsj3312libr,n457,1,R657445
-3,1977,JanJun,periodicals,438,1977_JanJun_periodicals_1977periodicalsj3312libr,n455,1,R661945
-3,1977,JanJun,music,2769,1977_JanJun_music_1977musicjanjune33152libr,n1448,1,R662612
-3,1977,JanJun,music,2759,1977_JanJun_music_1977musicjanjune33152libr,n1438,1,R662622
-3,1977,JanJun,periodicals,419,1977_JanJun_periodicals_1977periodicalsj3312libr,n436,1,R664320
-3,1977,JulDec,periodicals,472,1977_JulDec_periodicals_1977periodicalsj3312libr,n1049,1,R665114
-3,1977,JulDec,art,817,1977_JulDec_art_1977worksofartja331711libr,n1432,1,R665132
-3,1977,JulDec,periodicals,475,1977_JulDec_periodicals_1977periodicalsj3312libr,n1052,1,R665562
-3,1977,JulDec,film,273,1977_JulDec_film_1977motionpictur3311213libr,n436,1,R666045
-3,1977,JulDec,drama,195,1977_JulDec_drama_1977dramasjandec33134libr,n392,1,R670303
-3,1977,JulDec,drama,195,1977_JulDec_drama_1977dramasjandec33134libr,n271,1,R670309
-3,1977,JulDec,music,3129,1977_JulDec_music_1977musicjulydec33152libr,n1600,1,R673411
-3,1977,JulDec,music,3157,1977_JulDec_music_1977musicjulydec33152libr,n1628,1,R675799
-3,1977,JulDec,periodicals,457,1977_JulDec_periodicals_1977periodicalsj3312libr,n1034,1,R675983
-3,1977,JulDec,periodicals,482,1977_JulDec_periodicals_1977periodicalsj3312libr,n1059,1,R679472
-3,1977,JulDec,periodicals,493,1977_JulDec_periodicals_1977periodicalsj3312libr,n1074,1,R683937
-3,1977,JulDec,periodicals,463,1977_JulDec_periodicals_1977periodicalsj3312libr,n1040,1,R684283
-3,1977,JulDec,periodicals,487,1977_JulDec_periodicals_1977periodicalsj3312libr,n1064,1,R685175
+1,1975,JulDec,music,2390,1975_juldec_music,n1231,1,R615644
+1,1975,JulDec,music,2391,1975_juldec_music,n1232,1,R615644
+1,1975,JulDec,drama,164,1975_JulDec_drama_catalogofcopyrig32934libr,n369,1,R616982
+1,1975,JulDec,music,2435,1975_juldec_music,n1276,1,R621717
