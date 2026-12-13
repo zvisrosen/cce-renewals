@@ -47,8 +47,12 @@ def parse_text(text, cls, year):
     for r in rows:
         if re.fullmatch(r"R\d{4,6}", r.get("r") or ""):
             t, s, _ = P.split_desc(r.get("description", ""), cls)
-            out.setdefault(r["r"], {"reg": P.reg_key(r["reg"]) if r.get("reg") else "", "cd": P.iso(r.get("copyright_date") or ""),
-                                    "rd": P.iso(r.get("renewal_date") or ""), "title": t, "statement": s, "claim": r.get("claimant_text", "")})
+            v = {"reg": P.reg_key(r["reg"]) if r.get("reg") else "", "cd": P.iso(r.get("copyright_date") or ""),
+                 "rd": P.iso(r.get("renewal_date") or ""), "title": t, "statement": s, "claim": r.get("claimant_text", "")}
+            # 1973- layout: a bare "R619057." line heads each entry, so the same number
+            # also parses as an empty entry; keep the fullest reading of each number
+            if r["r"] not in out or sum(map(bool, v.values())) > sum(map(bool, out[r["r"]].values())):
+                out[r["r"]] = v
     return out
 
 
@@ -181,6 +185,10 @@ def main():
                 g = votes["_t"][tk]
                 if not junk(g["title"]):
                     new["title"] = g["title"]; new["statement"] = g["statement"] or r["statement"]
+            if "title" not in new and not r["title"].strip() and len(votes.get("title", {})) == 1:
+                g = votes["_t"][next(iter(votes["title"]))]
+                if not junk(g["title"]):
+                    new["title"] = g["title"]; new["statement"] = g["statement"] or r["statement"]; used_lone = True
             confirmed = sum(1 for f, v in (("rd", r["renewal_date"]), ("cd", r["reg_date"]), ("reg", r["reg_key"])) if v and agreed(f) == v) + (tk == N(r["title"])[:10] and bool(tk))
             if not new and not confirmed:
                 st["found by one reading only, nothing usable" if single else "no two families agree"] += 1; continue

@@ -29,11 +29,12 @@ def clean(t):
     t = re.sub(r"</?(td|tr|table|th|tbody|thead|br)[^>]*>", "\n", t, flags=re.I)
     t = re.sub(r"^#+\s*", "", t, flags=re.M).replace("**", "").replace("\\_", "_")
     t = HEADER.sub("", t)
-    t = re.sub(r"(?<![A-Za-z©])[Cc©]\s+(?=\d{1,2}\s?[A-Za-z]{3}\s?\d{2}\b)", "© ", t)
+    t = re.sub(r"(?<![A-Za-z©])[CcO0©]\s+(?=\d{1,2}\s?[A-Za-z]{3}\s?\d{2}\b)", "© ", t)
     t = re.sub(r"(?<=\d)\s?A[uU][qQgG]\s?(?=\d{2})", "Aug", t)
     t = re.sub(r"(?<=\d) (?=(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\d{2}\b)", "", t)
     t = re.sub(r"(?<=\d)(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)(?=\d{2}\b)", lambda m: m.group(1).capitalize(), t)
     t = re.sub(r"(?<=\d)0ct(?=\d{2}\b)", "Oct", t)
+    t = re.sub(r"\bE[0O](?=\d{5,6}\b)", "EU", t)        # EU read as E0 / EO
     # the renewal number after a renewal date, misread as a B (or 8) registration
     # (only a date that starts a clause, after "B12345. "; in a run of issues the
     # "date, B number" pairs are © dates and registrations)

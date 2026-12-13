@@ -166,8 +166,11 @@ That checked or filled 2,548 more renewals. LightOn 4B was then run on the
 pages of the rest (658 pages): with it, 756 more were checked or filled, 241 of
 them partly from a single reading whose value fills a blank and passes the
 strict check (a registration among those of nearby © dates, a renewal date
-within three days of its neighbours in the numbering). 1,233 still have
-borrowed fields; `pages_borrowed.csv` lists their pages.
+within three days of its neighbours in the numbering). A second pass, with the
+pages that had failed to copy and with two parser fixes (in the 1973-77 layout a
+bare "R619057." line heads each entry and was being read as an empty entry; "E0"
+read for "EU"), checked or filled 325 more. 908 still have borrowed fields;
+`pages_borrowed.csv` lists their pages.
 
 The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not
