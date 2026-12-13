@@ -25,7 +25,7 @@ def find_image(folder, leaf):
     if m:
         n = int(m.group(1))
         for f in files:
-            k = re.fullmatch(r"n0*(\d+)\.\w+", f)
+            k = re.fullmatch(r"n?0*(\d+)\.\w+", f)        # n0138.jpg, or 00001167.jpg
             if k and int(k.group(1)) == n:
                 return os.path.join(folder, f)
         return None

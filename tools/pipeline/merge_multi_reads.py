@@ -145,8 +145,7 @@ def main():
                 if len(tvals) == 1:
                     k, g = next(iter(tvals.items()))
                     votes["title"][k] += 1; votes.setdefault("_t", {})[k] = g
-            if seen < 2:
-                st["found by fewer than two families"] += 1; continue
+            single = seen < 2
             top = {f: c.most_common(1)[0] for f, c in votes.items() if f != "_t" and c}
             new = {}
             def agreed(f):
@@ -154,6 +153,18 @@ def main():
                     return top[f][0]
                 return None
             rd, cd, reg, tk = agreed("rd"), agreed("cd"), agreed("reg"), agreed("title")
+            # a field only one reading gives (or the readings split on) may fill a
+            # blank, if exactly one candidate passes the strict check
+            def lone(f, ok):
+                c = [v for v in votes.get(f, {}) if ok(v)]
+                return c[0] if len(c) == 1 else None
+            used_lone = False
+            if not rd and not r["renewal_date"]:
+                rd = lone("rd", lambda v: rd_ok(key, v)); used_lone |= bool(rd)
+            if not cd and not r["reg_date"]:
+                cd = lone("cd", lambda v: cd_ok(v, year)); used_lone |= bool(cd)
+            if not reg and not r["reg_key"]:
+                reg = lone("reg", lambda v: reg_ok(v, cd or r["reg_date"])); used_lone |= bool(reg)
             if rd and rd != r["renewal_date"] and (not r["renewal_date"] or not rd_ok(key, r["renewal_date"])) and rd_ok(key, rd, 31):
                 new["renewal_date"], new["renewal_year"] = rd, rd[:4]
             if cd and cd != r["reg_date"] and (not r["reg_date"] or not cd_ok(r["reg_date"], year)) and cd_ok(cd, year):
@@ -172,13 +183,16 @@ def main():
                     new["title"] = g["title"]; new["statement"] = g["statement"] or r["statement"]
             confirmed = sum(1 for f, v in (("rd", r["renewal_date"]), ("cd", r["reg_date"]), ("reg", r["reg_key"])) if v and agreed(f) == v) + (tk == N(r["title"])[:10] and bool(tk))
             if not new and not confirmed:
-                st["no two families agree"] += 1; continue
+                st["found by one reading only, nothing usable" if single else "no two families agree"] += 1; continue
+            if single or used_lone:
+                st["used a single reading that passes the checks"] += 1
             for f in ("title", "reg_key", "reg_date", "renewal_date"):
                 if f in new and new[f] != r[f]:
                     st[f"changed: {f}"] += 1
             r.update(new)
             r["notes"] = r["notes"].replace("renewal number found, but not its entry text",
-                                            "renewal number first found without its entry text; entry text since checked against " + str(seen) + " readings of the page")
+                                            "renewal number first found without its entry text; entry text since checked against " + str(seen) + " readings of the page"
+                                            + ("" if not (single or used_lone) else " (some fields from one reading, checked against the numbering)"))
             st["updated or confirmed"] += 1
     for y in data:
         with open(D / "renewals" / f"{y}.csv", "w", encoding="utf-8", newline="") as fh:

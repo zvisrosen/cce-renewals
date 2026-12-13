@@ -162,8 +162,12 @@ over a line, "R33542-\n33543"). A field is taken when at least two model
 families give the same value and it passes the same checks; a registration the
 row already has is never replaced in this step, and a title only when two
 families agree and the new one does not start with the tail of the entry before.
-That checked or filled 2,548 more renewals; 1,989 still have borrowed fields,
-and `pages_borrowed.csv` now lists only their pages.
+That checked or filled 2,548 more renewals. LightOn 4B was then run on the
+pages of the rest (658 pages): with it, 756 more were checked or filled, 241 of
+them partly from a single reading whose value fills a blank and passes the
+strict check (a registration among those of nearby © dates, a renewal date
+within three days of its neighbours in the numbering). 1,233 still have
+borrowed fields; `pages_borrowed.csv` lists their pages.
 
 The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not
