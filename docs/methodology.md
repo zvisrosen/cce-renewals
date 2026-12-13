@@ -171,7 +171,18 @@ pages that had failed to copy and with two parser fixes (in the 1973-77 layout a
 bare "R619057." line heads each entry and was being read as an empty entry; "E0"
 read for "EU"), checked or filled 325 more. Twelve of the densest pages were
 then transcribed by Claude Sonnet from crops of the page image (one column at a
-time), which checked or filled 181 more. 727 still have borrowed fields. About
+time), which checked or filled 181 more, and LightOn 4B on the located pages 15
+more.
+
+Many of the rest turned out not to belong to the volume they were placed in at
+all. Renewal numbers are shared by every class, and a number missing from a
+volume's sequence had been put there with fields borrowed from a neighbour or a
+local model; but it is printed in none of our readings of that volume (page
+2755 of the 1977 January-June music volume goes from R662541 to R662547), and
+the Stanford database has it for a book. Such rows (213) were replaced by the
+Stanford record (`borrowed_to_stanford.py`); 202 of the 213 Stanford renewal
+dates sit within three days of their neighbours in the numbering. 28 more that
+are printed in some reading are flagged instead. 499 still have borrowed fields. About
 half of these numbers are printed in none of the readings we have: their
 numbers came from lists or other sources, and their pages could not be found
 from the numbering (before 1973 the catalog is in title or claimant order, and
