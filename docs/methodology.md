@@ -94,6 +94,16 @@ agree. It does not spread a heading that is not a newspaper's: the 1963
 issues filed under THE NATIONAL GEOGRAPHIC MAGAZINE are numbered and dated as a
 daily and are listed as rechecks instead.
 
+Thirty rows had a renewal number that cannot be a 1946-series number (a few
+digits, or a leading 0). Seventeen were settled by hand from the printed text
+and the numbering (`fix_suspect_numbers.py`): ten were second copies of a
+renewal already in the data with its full number, three were not renewals (two
+cross-references and a map's township range), one was merged into the renewal it
+belongs to, and three were given their number (R228.2 → R22882, R50^43 →
+R50643, "R2 2509" → R282509), each a number missing from the data and between
+neighbours with the same renewal date. The other thirteen are listed in
+`rechecks.csv`.
+
 The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not
 bad scans; some carry a title or section page but no renewals. Most are

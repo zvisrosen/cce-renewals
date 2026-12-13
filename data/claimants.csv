@@ -1,31 +1,20 @@
 renewal_key,catalog_year,name,as_printed,code,basis,of
-R2,1961,"Time, Inc.","Time, Inc.",PCW,proprietor of a composite work,
-R6,1976,E Jack Edwards,E Jack Edwards,A,author,
-R50,1949,"^43, 3Aug49, Ottavio Tiby","^43, 3Aug49, Ottavio Tiby",E,executor,
+R282509,1961,"Time, Inc.","Time, Inc.",PCW,proprietor of a composite work,
+R50643,1949,Ottavio Tiby,Ottavio Tiby,E,executor,
 R114,1955,Al Sherman,"Al Sherman, Al Lewis & Little Jack Little",A,author,'s
 R114,1955,Al Lewis,"Al Sherman, Al Lewis & Little Jack Little",A,author,'s
 R114,1955,Little Jack Little,"Al Sherman, Al Lewis & Little Jack Little",A,author,'s
 R155,1955,Anita Olshanetsky Willens,Anita Olshanetsky Willens,C,child,
 R155,1955,Sherry Olshanetsky,Sherry Olshanetsky,W,widow(er),
 R164,1956,"Street & Smith Publications, Inc.","Street & Smith Publications, Inc.",PCW,proprietor of a composite work,
-R174,1956,M. Witmark & Sons,M. Witmark & Sons,PWH,proprietor of a work made for hire,
 R179,1956,Dorothe Trent,Dorothe Trent,W,widow(er),
-R180,1956,Jean Schwartz,Jean Schwartz,A,author,
-R220,1958,Sanborn Map Co.,Sanborn Map Co.,PWH,proprietor of a work made for hire,
 R227,1959,Inise Korngold,Inise Korngold,W,widow(er),
 R227,1959,George W. Korngold,George W. Korngold,C,child,
 R227,1959,& Ernst W. Korngold,& Ernst W. Korngold,C,child,
-R228,1947,2; 10Oct47; Rudolf Friml,2; 10Oct47; Rudolf Friml,A,author,m
-R228,1947,Otto Harbach,Otto Harbach,A,author,
-R228,1947,Mrs. David Baldwin,Mrs. David Baldwin,W,widow(er),B. Dudley
-R237,1959,Para- mount Pictures Corp.,Para- mount Pictures Corp.,PWH,proprietor of a work made for hire,
-R326,1963,Carmela Mule,Carmela Mule,W,widow(er),
-R415,1968,Adam Kowalski,Adam Kowalski & Fr. Izbicki,A,author,
-R415,1968,Fr. Izbicki,Adam Kowalski & Fr. Izbicki,A,author,
+R22882,1947,Rudolf Friml,Rudolf Friml,A,author,m
+R22882,1947,Otto Harbach,Otto Harbach,A,author,
+R22882,1947,Mrs. David Baldwin,Mrs. David Baldwin,W,widow(er),B. Dudley
 R461,1951,Adolf Fuchs,Adolf Fuchs,Wr,widow(er),
-R615,1975,asal Pictures,asal Pictures,PWH,proprietor of a work made for hire,
-R620,1975,"€4,. Lene Ranger Television, Inc.","€4,. Lene Ranger Television, Inc.",PWH,proprietor of a work made for hire,
-R651,1977,illie Jean williams Berlin,illie Jean williams Berlin,W,widow(er),
 R820,1948,Lucien Garban,Lucien Garban,A,author,transcription
 R1448,1955,"Francis, Day & Hunter, Ltd.","Francis, Day & Hunter, Ltd.",PWH,proprietor of a work made for hire,F. E. Barry
 R1506,1955,%224. Edyth Thompson,%224. Edyth Thompson & | Helen T. Seibel,C,child,J. W. Thompson
@@ -518349,7 +518338,6 @@ R644801,1976,Wesley H. Rose,Wesley H. Rose & Lester F. Rose,A,author,
 R644801,1976,Lester F. Rose,Wesley H. Rose & Lester F. Rose,A,author,
 R644802,1976,Wesley H. Rose & Lester,Wesley H. Rose & Lester,C,child,
 R644803,1976,Wesley H. Lester F. Rose,Wesley H. Lester F. Rose,C,child,
-R644804,1976,"835, 3644767. Jack Edwards","835, 3644767. Jack Edwards",A,author,
 R644805,1976,Jack Edwards,Jack Edwards,A,author,
 R644805,1976,28Oct76; r6 promise me. m harry mann. 260ct49; 30183052. Harry Mann,28Oct76; r6 promise me. m harry mann. 260ct49; 30183052. Harry Mann,A,author,
 R644808,1976,Richard Rodgers,Richard Rodgers,A,author,
@@ -750667,3 +750655,4 @@ R665221,1977,West Publishing Company,West Publishing Company,PWH,proprietor of a
 R679075,1977,© West Publishing Company,© West Publishing Company,PWH,proprietor of a work made for hire,
 R679076,1977,© West Publishing Company,© West Publishing Company,PWH,proprietor of a work made for hire,
 R684500,1977,American Society for Microbiology,American Society for Microbiology,PCW,proprietor of a composite work,
+R644804,1976,Jack Edwards,Jack Edwards,A,author,
