@@ -74,7 +74,27 @@ filled from the MinerU reading.
 
 Scan leaves with no entries at all in our OCR were read from the Internet
 Archive's OCR: 542 renewals were added this way (mostly 1973–74 music), each
-with a renewal date in the catalog year and a registration number. The remaining pages with no entries in years whose count falls short of the
+with a renewal date in the catalog year and a registration number. 
+Every periodicals section was then compared with the Internet Archive's OCR of
+the same leaves (`ia_periodicals.py`): any renewal number in that OCR but not in
+the data was read from it, and kept only if its renewal date is in the catalog
+year and where its neighbours in the numbering are, its © date is 27–29 years
+earlier, and it has a class B registration number. For 1951–76 this found very
+little (a few to a few dozen a year). The exception was the July–December 1977
+periodicals volume, where nearly all of p. 474 and much of p. 475 of the New
+York Times issue table had been missed: issue tables print three
+columns of "issue no., © date, registration" followed by three "renewal date,
+R number" pairs on each line, and these were split and paired column by column.
+That added 137 issue-table renewals (132 from 1977, 128 of them on pp. 474–475) and 132 renewals
+read with the ordinary entry parser; all 269 are listed in `rechecks.csv`.
+The same step gave bare issue-number rows of a daily's issue table the heading
+and claimant of the table they belong to (1,112 rows: the New York Times, the
+Herald Tribune), where at least two headed issues within 300 issue numbers
+agree. It does not spread a heading that is not a newspaper's: the 1963
+issues filed under THE NATIONAL GEOGRAPHIC MAGAZINE are numbered and dated as a
+daily and are listed as rechecks instead.
+
+The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not
 bad scans; some carry a title or section page but no renewals. Most are
 harmless, but the 15 blank pages of the July–December 1971 music volume

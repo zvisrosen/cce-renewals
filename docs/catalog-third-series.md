@@ -129,16 +129,22 @@ notes that its figures "do not necessarily represent the exact number of
 entries in this issue." Music, drama, film and maps agree within about 1% over
 the whole period.
 
-The large gap is in **periodicals**: about 89% overall, and 55–83% for 1951 and
-1954–1960 and 64% for 1973, against 92–100% in most other years. For 1955–60,
-every renewal page was read again with a second OCR model (MinerU) and gave the
-same renewal numbers as the first reading, page for page, so nothing is missing
-from the text. The difference must be in what the totals count. A likely
-explanation is that the periodicals figure includes renewals of contributions to
-periodicals, which were registered as class A (plain A numbers before October
-1928, then A5) and are printed with the books in Part 1. The Copyright Office's
-counts list contribution renewals separately for 1951–56 and give them as "[not
-given]" from 1957. This has not yet been tested against the Part 1 transcriptions.
+The large gap is in **periodicals**, and it is in what the totals count rather
+than in missing entries. For 1955–60 every renewal page was read again with a
+second OCR model (MinerU) and gave the same renewal numbers as the first reading,
+page for page; the Internet Archive's own OCR of those volumes has almost no
+renewal numbers that are not already in the data.
+
+From the July–December 1955 volume to the July–December 1960 volume, the
+printed periodicals total matches the periodicals section *plus* the renewals of
+contributions to periodicals, which are printed with the books in Part 1 (taken
+here from NYPL's transcription). Half by half, the difference falls from
+500–1,100 to under about 200 (the worst is January–June 1960, at −359). Before
+mid-1955 and from 1961, the total matches the periodicals section alone, and
+adding the contributions overshoots by 500–700. So for those eleven half-years
+the catalog counted contributions in the periodicals figure. `data/coverage.csv`
+notes this on the affected years. The gap that is left (about 100–350 a
+half-year in 1956–60) has not been explained.
 
 ## References
 
