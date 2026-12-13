@@ -112,6 +112,18 @@ digits, or a leading 0). All were settled by reading the page
 * R820, a January 1946 renewal listed late in the 1948 music volume, is a real
   number from the start of the series; the card catalog has the same.
 
+The commonest cause of those suspect numbers, one printed entry read twice under
+two numbers, was then looked for across the whole dataset
+(`fix_misread_duplicates.py`): two rows with the same registration number and
+renewal date whose numbers differ by one digit (dropped, added or changed), where
+only one number sits among renewals of that date. 162 such second copies were
+dropped (R314250 beside R34250, R30447 beside R30467, R19486 beside R194861). In
+95 of the pairs the row with the right number had no entry text of its own (its
+number had been found in a list on the page, with fields borrowed from a nearby
+entry), so it took the text of the misread copy. `data/dropped_duplicates.csv`
+lists each dropped number and the number kept. Four pairs where the misfit is a
+Stanford record were left and flagged.
+
 The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not
 bad scans; some carry a title or section page but no renewals. Most are
