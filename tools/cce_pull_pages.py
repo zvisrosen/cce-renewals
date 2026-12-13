@@ -6,6 +6,8 @@ cce_fetch.py image folders, so they can be checked by eye.
 Usage
   python cce_pull_pages.py --input F:\\Downloads\\cce_renewals --list pages_to_review.csv
   (writes to F:\\Downloads\\cce_renewals\\pages_to_review\\ unless --out is given)
+  python cce_pull_pages.py --input F:\\Downloads\\cce_renewals --list pages_borrowed.csv --batch 1
+  (lists with a "batch" column: copies only that batch, to <list name>_batch<N>\\)
 
 Each image is copied as  <year>_<half>_<class>_p<printed page>_<leaf>.<ext>
 e.g. 1971_JulDec_music_p2609_n0927.jpg. The scan leaf is worked out from the
@@ -53,11 +55,16 @@ def main():
     ap.add_argument("--list", default="pages_to_review.csv")
     ap.add_argument("--out", default=None)
     ap.add_argument("--spread", type=int, default=0, help="also copy this many leaves either side")
+    ap.add_argument("--batch", type=int, default=None, help="only this batch of a list with a batch column")
     a = ap.parse_args()
-    out = a.out or os.path.join(a.input, "pages_to_review")
+    base = os.path.splitext(os.path.basename(a.list))[0]
+    out = a.out or os.path.join(a.input, "pages_to_review" if base == "pages_to_review" and a.batch is None
+                                else base + (f"_batch{a.batch}" if a.batch is not None else ""))
     os.makedirs(out, exist_ok=True)
     found = missing = 0
     for r in csv.DictReader(open(a.list, encoding="utf-8-sig")):
+        if a.batch is not None and r.get("batch") and int(r["batch"]) != a.batch:
+            continue
         folder = os.path.join(a.input, "images", r["image_folder"])
         for d in range(-a.spread, a.spread + 1):
             leaf = shift(r["scan_leaf"], d)
