@@ -35,7 +35,7 @@ NOT_RENEWAL = {
 }
 # genuine numbers that only look wrong
 GENUINE = {
-    "R820": "a January 1946 renewal (early in the 1946 series) listed late in the 1948 volume; the card catalog has the same",
+    "R820": "a January 1946 renewal (early in the 1946 series) listed late in the 1948 volume; the card catalog and the renewal certificate (Class R No. 820, filed 7 Jan 1946) agree",
 }
 # entries on p. 70 of the Jan-Jun 1963 prints volume whose heading ran into the title
 FIELDS = {

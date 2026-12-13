@@ -11,7 +11,6 @@ R1506,1955,| Helen T. Seibel,%224. Edyth Thompson & | Helen T. Seibel,C,child,J.
 R1626,1956,May E. Klages,May E. Klages,W,widow(er),
 R1672,1948,Oliver Ditson co.,Oliver Ditson co.,PWH,proprietor of a work made for hire,D. Kaplan
 R1914,1947,Stansy music corp.,Stansy music corp.,PWH,proprietor of a work made for hire,
-R2450,1959,Sean O'Casey,Sean O'Casey,A,author,
 R2603,1960,Harry Brook,Harry Brook,A,author,
 R2910,1962,"W. B,. Saunders Co.","W. B,. Saunders Co.",PCW,proprietor of a composite work,
 R2945,1962,Percy Smith,Percy Smith,A,author,
@@ -28,7 +27,6 @@ R5549,1948,Rose Gershwin,Fred Jackson & Rose Gershwin,NK,next of kin,
 R5549,1948,B. G. DeSylva,B. G. DeSylva,A,author,
 R5867,1974,Nita Crabbe Miller Spivey Thrash,Nita Crabbe Miller Spivey Thrash,W,widow(er),
 R5884,1974,Horace Wooten King,Horace Wooten King,A,author,
-R6004,1975,National Wildlife Federation,National Wildlife Federation,PWH,proprietor of a work made for hire,
 R6113,1975,Emanuel Martin Greenberg,Emanuel Martin Greenberg,A,author,
 R6335,1976,Helevi Elsa Nordstrom,Helevi Elsa Nordstrom,A,author,
 R6381,1976,"Eddie Nelson, Jr.","Eddie Nelson, Jr. & Covboy Copas. slu C 5aug49; EP39311.Ed Nelson,Jr.",A,author,
@@ -36035,6 +36033,7 @@ R44579,1949,"Walter Jacobs, inc.","Walter Jacobs, inc.",PCW,proprietor of a comp
 R44580,1949,"Walter Jacobs, inc.","Walter Jacobs, inc.",PCW,proprietor of a composite work,
 R44581,1949,"Walter Jacobs, inc.","Walter Jacobs, inc.",PCW,proprietor of a composite work,
 R44582,1949,"Walter Jacobs, inc.","Walter Jacobs, inc.",PCW,proprietor of a composite work,
+R44583,1949,"Walter Jacobs, inc.","Walter Jacobs, inc.",PCW,proprietor of a composite work,
 R44584,1949,"Walter Jacobs, inc.","Walter Jacobs, inc.",PCW,proprietor of a composite work,
 R44585,1949,"Walter Jacobs, inc.","Walter Jacobs, inc.",PCW,proprietor of a composite work,
 R44586,1949,"Walter Jacobs, inc.","Walter Jacobs, inc.",PCW,proprietor of a composite work,
@@ -78003,7 +78002,6 @@ R83557,1951,McCall Corp.,McCall Corp.,PCW,proprietor of a composite work,
 R83558,1951,McCall Corp.,McCall Corp.,PCW,proprietor of a composite work,
 R83562,1951,T. S. Denison & Co.,T. S. Denison & Co.,PWH,proprietor of a work made for hire,
 R83563,1951,T. S. Denison & Co.,T. S. Denison & Co.,PWH,proprietor of a work made for hire,
-R83572,1951,"Harms, inc.","Harms, inc.",PWH,proprietor of a work made for hire,L. Kun
 R83579,1951,Mathilde Bilbro,Mathilde Bilbro,A,author,
 R83580,1951,Twentieth Century-Fox Film Corp.,Twentieth Century-Fox Film Corp.,PWH,proprietor of a work made for hire,
 R83581,1951,Twentieth Century-Fox Film Corp.,Twentieth Century-Fox Film Corp.,PWH,proprietor of a work made for hire,
@@ -79320,6 +79318,8 @@ R85088,1951,Natalie Bernhardt (Bernard),Natalie Bernhardt (Bernard),W,widow(er),
 R85089,1951,Harry Owens,Harry Owens,A,author,
 R85090,1951,Sigmund Romberg,Sigmund Romberg,A,author,
 R85091,1951,Isham Jones,Isham Jones,A,author,m
+R85099,1951,Neva Jenkins,Neva Jenkins & Ada Jenkins Colton,NK,next of kin,
+R85099,1951,Ada Jenkins Colton,Neva Jenkins & Ada Jenkins Colton,NK,next of kin,
 R85107,1951,Eric Mareo,Eric Mareo,A,author,
 R85108,1951,Eric Mareo,Eric Mareo,A,author,
 R85109,1951,Emile Jaques-Dalcroze,Emile Jaques-Dalcroze,A,author,
@@ -79825,8 +79825,6 @@ R85879,1951,Irving Berlin,Irving Berlin,A,author,
 R85880,1951,Irving Berlin,Irving Berlin,A,author,
 R85881,1951,Irving Berlin,Irving Berlin,A,author,
 R85882,1951,Irving Berlin,Irving Berlin,A,author,
-R85885,1951,Doreen E. Elton,Doreen E. Elton,C,child,P. Edgar
-R85885,1951,L. Silberman,L. Silberman,A,author,m
 R85888,1951,Doreen E. Elton,Doreen E. Elton,C,child,P. Edgar
 R85888,1951,L. Silberman,L. Silberman,A,author,m
 R85889,1951,Dorothy L. Rosamonde,Dorothy L. Rosamonde,A,author,w
@@ -91098,6 +91096,8 @@ R98568,1952,Hilda Milvain,Hilda Milvain,A,author,
 R98569,1952,Bernard Hamblen,Bernard Hamblen,A,author,
 R98570,1952,Emily White,Emily White,W,widow(er),
 R98571,1952,"Boosey & Hawkes, inc.","Boosey & Hawkes, inc.",PWH,proprietor of a work made for hire,M. Williams
+R98592,1952,Oscar Hammerstein 2d,Oscar Hammerstein 2d,A,author,
+R98592,1952,Otto A. Harbach,Otto A. Harbach,A,author,
 R98597,1952,Frank Trumbauer,Frank Trumbauer,A,author,
 R98598,1952,Jack Meskill,"Jack Meskill, Al Sherman",A,author,'s
 R98598,1952,Al Sherman,"Jack Meskill, Al Sherman",A,author,'s
@@ -97539,6 +97539,9 @@ R105788,1953,"Warner Bros. Pictures, inc.","Warner Bros. Pictures, inc.",PCB,pro
 R105789,1953,"Warner Bros. Pictures, inc.","Warner Bros. Pictures, inc.",PCB,proprietor of a work copyrighted by a corporate body,
 R105790,1953,"Warner Bros. Pictures, inc.","Warner Bros. Pictures, inc.",PCB,proprietor of a work copyrighted by a corporate body,
 R105791,1953,"Warner Bros. Pictures, inc.","Warner Bros. Pictures, inc.",PCB,proprietor of a work copyrighted by a corporate body,
+R105795,1952,Ira Gershwin,Ira Gershwin,A,author,
+R105795,1952,Frances Godowsky,Frances Godowsky & Arthur Gershwin,NK,next of kin,G. Gershwin
+R105795,1952,Arthur Gershwin,Frances Godowsky & Arthur Gershwin,NK,next of kin,G. Gershwin
 R105797,1953,"April Productions, inc.","April Productions, inc.",PWH,proprietor of a work made for hire,
 R105798,1953,Billy Rose,Billy Rose,A,author,
 R105799,1953,Carol Gay McGill,Carol Gay McGill,C,child,
@@ -99515,6 +99518,7 @@ R108029,1953,Tom Burke,Billy Taylor & Tom Burke,A,author,'s
 R108030,1953,Jack McCoy,Jack McCoy,A,author,
 R108031,1953,"Leo Feist, inc.","Leo Feist, inc.",PWH,proprietor of a work made for hire,W. Schulz
 R108032,1953,Jack McCoy,Jack McCoy,A,author,
+R108034,1953,James Francis McHugh,James Francis McHugh,A,author,
 R108035,1953,Quinto Maganini,Quinto Maganini,A,author,
 R108036,1953,Marguerite S. Dorey,Marguerite S. Dorey,C,child,
 R108037,1953,Marguerite S. Dorey,Marguerite S. Dorey,C,child,
@@ -101145,7 +101149,6 @@ R110175,1953,Ray Perkins,Ray Perkins,A,author,
 R110176,1953,"St. Gregory Guild, inc.","St. Gregory Guild, inc.",PWH,proprietor of a work made for hire,
 R110177,1953,"St. Gregory Guild, inc.","St. Gregory Guild, inc.",PWH,proprietor of a work made for hire,
 R110178,1953,Marie Seuel-Holst,Marie Seuel-Holst,A,author,
-R110180,1953,John Openshaw,John Openshaw,A,author,
 R110185,1953,Marie Seuel-Holst,Marie Seuel-Holst,A,author,
 R110186,1953,Evelyn Danzig,Evelyn Danzig,A,author,
 R110189,1953,Jean Frederick,Jean Frederick & Horatio Nicholls,A,author,'s
@@ -131858,7 +131861,6 @@ R145163,1955,Francis Drake (Pat) Ballard,Francis Drake (Pat) Ballard,A,author,
 R145164,1955,Mathilde Bilbro,Mathilde Bilbro,A,author,
 R145165,1955,Mathilde Bilbro,Mathilde Bilbro,A,author,
 R145166,1955,Roger Wilde,Roger Wilde,NK,next of kin,
-R145196,1955,An- dre de Basque,An- dre de Basque,A,author,
 R145226,1955,Curtis Pub. Co.,Curtis Pub. Co.,PCW,proprietor of a composite work,
 R145227,1955,Curtis Pub. Co.,Curtis Pub. Co.,PCW,proprietor of a composite work,
 R145228,1955,Curtis Pub. Co.,Curtis Pub. Co.,PCW,proprietor of a composite work,
@@ -140395,7 +140397,6 @@ R155118,1955,Paramount Pictures Corp.,Paramount Pictures Corp.,PWH,proprietor of
 R155119,1955,Paramount Pictures Corp.,Paramount Pictures Corp.,PWH,proprietor of a work made for hire,
 R155120,1955,Paramount Pictures Corp.,Paramount Pictures Corp.,PWH,proprietor of a work made for hire,
 R155121,1955,Print 11163. Ross Manufacturing Co.,Print 11163. Ross Manufacturing Co.,P,proprietor,
-R155122,1955,Spencer Williams,Spencer Williams,A,author,
 R155123,1955,Rube Bloom,Rube Bloom,A,author,
 R155124,1955,Herman Ruby,Herman Ruby,A,author,
 R155125,1955,Wm. Pollack,Wm. Pollack & James M. Pollack,C,child,
@@ -157494,6 +157495,7 @@ R174318,1956,Famous Music Corp.,Famous Music Corp.,PWH,proprietor of a work made
 R174320,1956,Mary De Bueris,Mary De Bueris,W,widow(er),
 R174321,1956,Suzanne Louise Lake,Suzanne Louise Lake,W,widow(er),
 R174326,1956,Soney & Sage Co.,Soney & Sage Co.,PWH,proprietor of a work made for hire,
+R174328,1956,Sanborn Map Co.,Sanborn Map Co.,PWH,proprietor of a work made for hire,
 R174333,1956,A. De Vekey,A. De Vekey,A,author,
 R174334,1956,Florence Dunhill,Florence Dunhill,W,widow(er),
 R174335,1956,Jac Bonset,Jac Bonset,A,author,
@@ -160546,7 +160548,6 @@ R177687,1956,L. Wolfe Gilbert,L. Wolfe Gilbert & Abel Baer,A,author,'s
 R177687,1956,Abel Baer,L. Wolfe Gilbert & Abel Baer,A,author,'s
 R177688,1956,L. Wolfe Gilbert,L. Wolfe Gilbert & Abel Baer,A,author,'s
 R177688,1956,Abel Baer,L. Wolfe Gilbert & Abel Baer,A,author,'s
-R177705,1956,M. Witmark & Sons,M. Witmark & Sons,PWH,proprietor of a work made for hire,R. Perkins
 R177771,1956,Houghton Mifflin Co.,Houghton Mifflin Co.,PWH,proprietor of a work made for hire,
 R177774,1956,Karoline Weill-Davis,Karoline Weill-Davis,W,widow(er),K. Weill
 R177775,1956,Karoline Weill-Davis,Karoline Weill-Davis,W,widow(er),K. Weill
@@ -161315,7 +161316,6 @@ R178638,1956,Walter G. Samuels,Walter G. Samuels,A,author,
 R178639,1956,John Jacob Loeb,John Jacob Loeb,A,author,
 R178640,1956,Sammy Lerner,Sammy Lerner,A,author,
 R178641,1956,Al Hoffman,Al Hoffman,A,author,
-R178645,1956,Willard Sektberg,Willard Sektberg,A,author,
 R178647,1956,Fred Ahlert,Fred Ahlert & Richard Ahlert,C,child,
 R178647,1956,Richard Ahlert,Fred Ahlert & Richard Ahlert,C,child,
 R178648,1956,Fred Ahlert,Fred Ahlert & Richard Ahlert,C,child,
@@ -165594,7 +165594,6 @@ R183440,1956,Security First National Bank of Los Angeles,Security First National
 R183441,1956,Robert Stolz,Robert Stolz,A,author,
 R183442,1956,Robert Stolz,Robert Stolz,A,author,
 R183443,1956,Security First National Bank of Los Angeles,Security First National Bank of Los Angeles,E,executor,C. W. Cadman
-R183445,1956,Sidney Clare,Sidney Clare,A,author,
 R183446,1957,Irving Berlin,Irving Berlin,A,author,
 R183447,1957,Irving Berlin,Irving Berlin,A,author,
 R183448,1957,Gordon Jacob,Gordon Jacob,A,author,
@@ -208383,8 +208382,6 @@ R233032,1959,Arthur M. Poister,Arthur M. Poister,A,author,
 R233033,1959,Madge C. Williams,Madge C. Williams,A,author,
 R233034,1959,George G. Greene,George G. Greene,A,author,
 R233035,1959,Claude Hackelton,Claude Hackelton,A,author,
-R233050,1959,George S. Kaufman,George S. Kaufman,A,author,
-R233050,1959,Mare Connelly,Mare Connelly,A,author,
 R233054,1959,Reg Connelly,Reg Connelly,A,author,
 R233056,1959,Phyllis M. Coates,Phyllis M. Coates,W,widow(er),
 R233056,1959,Austin Coates,Austin Coates,C,child,
@@ -218789,7 +218786,6 @@ R245341,1959,Hanns Eisler,Hanns Eisler,A,author,
 R245342,1959,Hanns Eisler,Hanns Eisler,A,author,
 R245343,1959,Hanns Eisler,Hanns Eisler,A,author,
 R245344,1959,Jean Levesque Alfaro,Jean Levesque Alfaro,A,author,
-R245345,1959,Eisler,Eisler,A,author,
 R245347,1959,Beatrice V. H. Carter,Beatrice V. H. Carter,W,widow(er),
 R245348,1959,Beatrice V. H. Carter,Beatrice V. H. Carter,W,widow(er),
 R245349,1959,Ray Henderson,Ray Henderson,A,author,
@@ -551719,34 +551715,21 @@ R713676,1952,"The American Mercury Magazine, inc.","The American Mercury Magazin
 R747704,1976,The Saturday Evening Post Company,The Saturday Evening Post Company,PCW,proprietor of a composite work,
 R752263,1951,Gertrude Seymour,Gertrude Seymour,W,widow(er),
 R823588,1951,"The Arthur P. Schmidt Co., inc.","The Arthur P. Schmidt Co., inc.",PWH,proprietor of a work made for hire,C. P. Scott
-R825357,1951,"Harms, inc.","Harms, inc.",PWH,proprietor of a work made for hire,R. Bennett
 R834285,1966,Carl Mueller,Carl Mueller,A,author,
-R835244,1951,Dudley Powell,Dudley Powell,A,author,
 R835704,1951,Winifred May,Winifred May,A,author,w
 R835704,1951,Ethelwyn Mary Drummond,Ethelwyn Mary Drummond,W,widow(er),
-R843500,1951,Suzanne Mathé De Pauw,Suzanne Mathé De Pauw,C,child,
-R843524,1951,Henri Forterre,Henri Forterre,A,author,
 R844441,1951,"Street and Smith Publications, Inc.","Street and Smith Publications, Inc.",PCW,proprietor of a composite work,
 R844444,1951,McCall Corp.,McCall Corp.,PCW,proprietor of a composite work,
 R844445,1951,McCall Corp.,McCall Corp.,PCW,proprietor of a composite work,
 R860683,1951,Avery Claflin,Avery Claflin,A,author,
 R865205,1951,Eric Coates,Eric Coates,A,author,m
 R865205,1951,Joan Bennett,Joan Bennett,W,widow(er),
-R903813,1952,L. Wolfe Gilbert,"L. Wolfe Gilbert, Lester Santly & Paul Van Loan",A,author,'s
-R903813,1952,Lester Santly,"L. Wolfe Gilbert, Lester Santly & Paul Van Loan",A,author,'s
-R903813,1952,Paul Van Loan,"L. Wolfe Gilbert, Lester Santly & Paul Van Loan",A,author,'s
 R921235,1952,Spencer Williams,Spencer Williams,A,author,
-R935497,1952,Joe Holden,"Joe Holden, Nathan Holden, Esther Bittker, Moe L. Holdengraber, Jack Holden, Edith Echenberg & Frieda Moss",NK,next of kin,"S, Holden"
-R935497,1952,Nathan Holden,"Joe Holden, Nathan Holden, Esther Bittker, Moe L. Holdengraber, Jack Holden, Edith Echenberg & Frieda Moss",NK,next of kin,"S, Holden"
-R935497,1952,Esther Bittker,"Joe Holden, Nathan Holden, Esther Bittker, Moe L. Holdengraber, Jack Holden, Edith Echenberg & Frieda Moss",NK,next of kin,"S, Holden"
-R935497,1952,Moe L. Holdengraber,"Joe Holden, Nathan Holden, Esther Bittker, Moe L. Holdengraber, Jack Holden, Edith Echenberg & Frieda Moss",NK,next of kin,"S, Holden"
-R935497,1952,Jack Holden,"Joe Holden, Nathan Holden, Esther Bittker, Moe L. Holdengraber, Jack Holden, Edith Echenberg & Frieda Moss",NK,next of kin,"S, Holden"
-R935497,1952,Edith Echenberg,"Joe Holden, Nathan Holden, Esther Bittker, Moe L. Holdengraber, Jack Holden, Edith Echenberg & Frieda Moss",NK,next of kin,"S, Holden"
-R935497,1952,Frieda Moss,"Joe Holden, Nathan Holden, Esther Bittker, Moe L. Holdengraber, Jack Holden, Edith Echenberg & Frieda Moss",NK,next of kin,"S, Holden"
 R935973,1952,Horace Spence,Horace Spence,A,author,
 R953574,1952,Jennie Scott Bouce,Jennie Scott Bouce,NK,next of kin,
 R991353,1952,Dag Rangstrém,Dag Rangstrém,C,child,
-R993524,1952,Norman Peterkin,Norman Peterkin,A,author,
+R994135,1952,Ora Pease,Ora Pease,W,widow(er),
+R994135,1952,Ed. G. Nelson,Ed. G. Nelson,A,author,
 RR37,1947,Whitlock Cordage Co.,Whitlock Cordage Co.,P,proprietor,
 RR38,1947,Charles N. Miller Co.,Charles N. Miller Co.,P,proprietor,
 RR39,1947,Placentia Mutual Orange Assn.,Placentia Mutual Orange Assn.,P,proprietor,
@@ -750424,16 +750407,12 @@ R273683,1961,"Lebhar-Friedman Publications, Inc.","Lebhar-Friedman Publications,
 R273684,1961,"Lebhar-Friedman Publications, Inc.","Lebhar-Friedman Publications, Inc.",PCW,proprietor of a composite work,
 R273685,1961,"Lebhar-Friedman Publications, Inc.","Lebhar-Friedman Publications, Inc.",PCW,proprietor of a composite work,
 R273686,1961,"Lebhar-Friedman Publications, Inc.","Lebhar-Friedman Publications, Inc.",PCW,proprietor of a composite work,
-R362655,1965,"Popular Library, Inc.","Popular Library, Inc.",PCW,proprietor of a composite work,
 R378474,1966,Yale University,Yale University,PCW,proprietor of a composite work,
 R451430,1968,Curtis Pub. Co.,Curtis Pub. Co.,PCW,proprietor of a composite work,
 R470404,1969,Liberty Library Corp.,Liberty Library Corp.,PCW,proprietor of a composite work,
 R471395,1969,Mary Boyd Higgins,Mary Boyd Higgins,PCW,proprietor of a composite work,
 R492583,1970,© West Pub. Co.,© West Pub. Co.,PWH,proprietor of a work made for hire,
-R492586,1970,© West Pub. Co.,© West Pub. Co.,PWH,proprietor of a work made for hire,
-R492590,1970,© West Pub. Co.,© West Pub. Co.,PWH,proprietor of a work made for hire,
 R588528,1974,Christian Science Publishing Society,Christian Science Publishing Society,PWH,proprietor of a work made for hire,
-R588554,1974,American Legion,American Legion,PCW,proprietor of a composite work,
 R657467,1977,"DC Comics, Inc.","DC Comics, Inc.",PWH,proprietor of a work made for hire,
 R657482,1977,"DC Comics, Inc.","DC Comics, Inc.",PWH,proprietor of a work made for hire,
 R655242,1977,"The Conde Nast Publications, Inc.","The Conde Nast Publications, Inc.",PCW,proprietor of a composite work,
@@ -750445,8 +750424,21 @@ R657976,1977,"Hearst Magazines, Inc.","Hearst Magazines, Inc.",PCW,proprietor of
 R651171,1977,The Hearst Corporation,The Hearst Corporation,PCW,proprietor of a composite work,
 R651172,1977,The Hearst Corporation,The Hearst Corporation,PCW,proprietor of a composite work,
 R665220,1977,West Publishing Company,West Publishing Company,PWH,proprietor of a work made for hire,
-R665221,1977,West Publishing Company,West Publishing Company,PWH,proprietor of a work made for hire,
 R679075,1977,© West Publishing Company,© West Publishing Company,PWH,proprietor of a work made for hire,
 R679076,1977,© West Publishing Company,© West Publishing Company,PWH,proprietor of a work made for hire,
 R684500,1977,American Society for Microbiology,American Society for Microbiology,PCW,proprietor of a composite work,
 R644804,1976,Jack Edwards,Jack Edwards,A,author,
+R49406,1949,Ronald Jeans,Ronald Jeans,A,author,w
+R53134,1949,William Arthur Reilly,William Arthur Reilly,NK,next of kin,
+R60488,1950,Faith Eugenie Braham,Faith Eugenie Braham,W,widow(er),
+R66987,1950,Dorothy Mitchell Gould,Dorothy Mitchell Gould,W,widow(er),
+R70590,1950,Werner Janssen,Werner Janssen,A,author,m
+R111077,1953,Marcel Israel,Marcel Israel,A,author,
+R291645,1962,"Metro- Goldwyn-Mayer, Inc. as successor in interest to Loew's, Inc. & Metro- Goldwyn-Mayer Corp.","Metro- Goldwyn-Mayer, Inc. as successor in interest to Loew's, Inc. & Metro- Goldwyn-Mayer Corp.",PWH,proprietor of a work made for hire,
+R356564,1965,Famous Music Corp.,Famous Music Corp.,PWH,proprietor of a work made for hire,
+R376856,1966,Julio Blanco,Julio Blanco,A,author,
+R446529,1968,Helmuth Walcha,Helmuth Walcha,A,author,
+R513106,1971,Harold J. Rome,Harold J. Rome,A,author,
+R672451,1977,The Christian Science Publishing Society,The Christian Science Publishing Society,PWH,proprietor of a work made for hire,
+R673276,1977,West Publishing Company,West Publishing Company,PWH,proprietor of a work made for hire,
+R681044,1977,"Downe Publishing, Inc., a wholly owned subsidiary of Downe Communications, Inc.","Downe Publishing, Inc., a wholly owned subsidiary of Downe Communications, Inc.",PCW,proprietor of a composite work,

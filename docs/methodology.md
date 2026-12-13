@@ -110,19 +110,37 @@ digits, or a leading 0). All were settled by reading the page
   R282509), each missing from the data and between neighbours with the same
   renewal date;
 * R820, a January 1946 renewal listed late in the 1948 music volume, is a real
-  number from the start of the series; the card catalog has the same.
+  number from the start of the series; the card catalog and the renewal
+  certificate agree.
 
 The commonest cause of those suspect numbers, one printed entry read twice under
 two numbers, was then looked for across the whole dataset
-(`fix_misread_duplicates.py`): two rows with the same registration number and
-renewal date whose numbers differ by one digit (dropped, added or changed), where
-only one number sits among renewals of that date. 162 such second copies were
-dropped (R314250 beside R34250, R30447 beside R30467, R19486 beside R194861). In
-95 of the pairs the row with the right number had no entry text of its own (its
-number had been found in a list on the page, with fields borrowed from a nearby
-entry), so it took the text of the misread copy. `data/dropped_duplicates.csv`
-lists each dropped number and the number kept. Four pairs where the misfit is a
-Stanford record were left and flagged.
+(`fix_misread_duplicates.py`):
+
+* two rows with the same registration number and renewal date, whose numbers
+  differ by one digit (dropped, added or changed), where only one number sits
+  among renewals of that date: 152 second copies dropped (R314250 beside R34250,
+  R30447 beside R30467, R19486 beside R194861). In 95 of the pairs the row with
+  the right number had no entry text of its own, so it took the text of the
+  misread copy. Ten pairs whose titles differ (one registration can cover
+  several songs) and four where the misfit is a Stanford record were flagged
+  instead;
+* rows read only from the Internet Archive's OCR that repeat an entry we already
+  have: same renewal date and registration (or title), and a number within two
+  digit-edits of ours, including two digits swapped (R665221 / R656221): 26
+  dropped. Runs of periodical issues within 20 numbers of each other were left
+  alone, since they legitimately share registrations.
+
+`data/dropped_duplicates.csv` lists each dropped number and the number kept.
+
+About 7,000 renewal numbers were found on a page without their entry text and
+took their fields from a nearby entry or a model fill. Where the Internet
+Archive's OCR has that number exactly once and the text before it parses to the
+same renewal date and registration (`fill_borrowed_from_ia.py`), blank fields
+were filled from it (116 rows), and where the borrowed title disagrees with it
+the row is flagged (33). The rest could not be checked this way: about 3,700
+numbers are missing or repeated in IA's OCR, and 1,700 come from volumes taken
+from other copies.
 
 The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not
