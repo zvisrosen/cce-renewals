@@ -95,14 +95,22 @@ issues filed under THE NATIONAL GEOGRAPHIC MAGAZINE are numbered and dated as a
 daily and are listed as rechecks instead.
 
 Thirty rows had a renewal number that cannot be a 1946-series number (a few
-digits, or a leading 0). Seventeen were settled by hand from the printed text
-and the numbering (`fix_suspect_numbers.py`): ten were second copies of a
-renewal already in the data with its full number, three were not renewals (two
-cross-references and a map's township range), one was merged into the renewal it
-belongs to, and three were given their number (R228.2 → R22882, R50^43 →
-R50643, "R2 2509" → R282509), each a number missing from the data and between
-neighbours with the same renewal date. The other thirteen are listed in
-`rechecks.csv`.
+digits, or a leading 0). All were settled by reading the page
+(`fix_suspect_numbers.py`):
+
+* 18 were second copies of a renewal already in the data under its full number
+  (one of them, SWEETHEART DON'T YOU DARE SAY NEVER in 1951, is printed twice in
+  the catalog; another had taken the title of the entry above it);
+* 7 were not renewals: two cross-references, a map's township range ("R 8, 9,
+  10 E"), and four rows read from a blank leaf of the January–June 1963
+  commercial prints volume, where p. 70 shows through from the other side
+  (every renewal on p. 70 is in the data from the Online Books copy);
+* 1 was merged into the renewal it belongs to (R6 into R644804);
+* 3 were given their number (R228.2 → R22882, R50^43 → R50643, "R2 2509" →
+  R282509), each missing from the data and between neighbours with the same
+  renewal date;
+* R820, a January 1946 renewal listed late in the 1948 music volume, is a real
+  number from the start of the series; the card catalog has the same.
 
 The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not

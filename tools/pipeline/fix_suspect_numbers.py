@@ -14,12 +14,36 @@ from pathlib import Path
 DUPLICATE = {
     "R174": "R174793", "R180": "R180395", "R220": "R220367", "R237": "R237345", "R415": "R415967",
     "R615": "R615548", "R620": "R620607", "R05764": "R85764", "R326": "R326108", "R651": "R651522",
+    # checked against the page images
+    "R461": "R84611",    # SWEETHEART DON'T YOU DARE SAY NEVER: the entry is printed twice
+    "R114": "R148741",   # I'LL DO MY BEST, E691028 (IA: R1I4¥8741)
+    "R155": "R155456",   # A YIDISH MEIDEL DARF A YIDISHEN BOY, E678497
+    "R162": "R162475",   # FEDERAL REPORTER 2d, B12034: last of R162463-162475
+    "R164": "R164153",   # LOVE STORY MAGAZINE, B13518: in R164144-164154
+    "R179": "R179749",   # WHAT DOES IT MEAN WHEN THE OWL SAYS WHOO, EU12661 (the row had the title above it)
+    "R227": "R227831",   # DIE SCHONE HELENA, DP28167
+    "R467": "R467367",   # New York Times no.30706, B532082
 }
 # not a renewal: a cross-reference to another entry, or a number that is not an R number
 NOT_RENEWAL = {
     "R102": "cross-reference (SEE Surdo, Joseph) to R102408",
     "R08021": "cross-reference (SEE Atteridge, Harold Richard) to R98021",
     "R8": "a map's township range (R 8, 9, 10 E), not a renewal; the entry is a 1959 registration",
+    # p. 70 of the Jan-Jun 1963 commercial prints and labels, read through onto the blank
+    # page after it; every renewal on p. 70 is already in the data from the Online Books copy
+    "R02459": "bleed-through", "R017063": "bleed-through", "R017084": "bleed-through", "R017580": "bleed-through",
+}
+# genuine numbers that only look wrong
+GENUINE = {
+    "R820": "a January 1946 renewal (early in the 1946 series) listed late in the 1948 volume; the card catalog has the same",
+}
+# entries on p. 70 of the Jan-Jun 1963 prints volume whose heading ran into the title
+FIELDS = {
+    "R302692": {"heading": "POLAND SPRING (ME.) HOTEL.", "title": "Poland mineral spring water"},
+    "R306331": {"heading": "ROCCA BELLA OLIVE ASSN.", "title": "Rocca Bella", "cross_refs": "ROBINSON, MARY A. See ROBINSON (JAMES S.) APOTHECARY."},
+    "R309076": {"heading": "ROBINSON (JAMES S.) APOTHECARY.", "title": "Acephen tablets"},
+    "R317067": {"heading": "STANDARD BLEACHERY & PRINT. CO."},
+    "R317066": {"heading": "STANDARD BLEACHERY & PRINT. CO."},
 }
 # right number, read from the printed text and the numbering
 RENUMBER = {
@@ -60,6 +84,11 @@ def main(repo):
         dst["claimant_codes"] = src["claimant_codes"]
         dst["notes"] = (dst["notes"] + "; " if dst["notes"] else "") + f"title and claimant from a second reading of the entry that had been filed as {k}"
         gone.add(k)
+    for k, fields in FIELDS.items():
+        where[k][1].update(fields)
+    for k, why in GENUINE.items():
+        r = where[k][1]
+        r["notes"] = (r["notes"] + "; " if r["notes"] else "") + f"renewal number checked: {why}"
     for y in data:
         data[y] = [r for r in data[y] if r["renewal_key"] not in gone]
         with open(D / "renewals" / f"{y}.csv", "w", encoding="utf-8", newline="") as fh:
@@ -91,7 +120,7 @@ def main(repo):
         w = csv.DictWriter(fh, cf); w.writeheader(); w.writerows(out)
     # rechecks: drop resolved rows
     rd = csv.DictReader(open(D / "rechecks.csv", encoding="utf-8")); rf = rd.fieldnames
-    rc = [r for r in rd if not (r["renewal_key"] in gone or (r["renewal_key"] in rename and r["reason"] == "suspect renewal number"))]
+    rc = [r for r in rd if not (r["renewal_key"] in gone or (r["renewal_key"] in set(rename) | set(GENUINE) and r["reason"] == "suspect renewal number"))]
     for r in rc:
         r["renewal_key"] = rename.get(r["renewal_key"], r["renewal_key"])
     with open(D / "rechecks.csv", "w", encoding="utf-8", newline="") as fh:

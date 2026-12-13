@@ -1,20 +1,9 @@
 renewal_key,catalog_year,name,as_printed,code,basis,of
 R282509,1961,"Time, Inc.","Time, Inc.",PCW,proprietor of a composite work,
 R50643,1949,Ottavio Tiby,Ottavio Tiby,E,executor,
-R114,1955,Al Sherman,"Al Sherman, Al Lewis & Little Jack Little",A,author,'s
-R114,1955,Al Lewis,"Al Sherman, Al Lewis & Little Jack Little",A,author,'s
-R114,1955,Little Jack Little,"Al Sherman, Al Lewis & Little Jack Little",A,author,'s
-R155,1955,Anita Olshanetsky Willens,Anita Olshanetsky Willens,C,child,
-R155,1955,Sherry Olshanetsky,Sherry Olshanetsky,W,widow(er),
-R164,1956,"Street & Smith Publications, Inc.","Street & Smith Publications, Inc.",PCW,proprietor of a composite work,
-R179,1956,Dorothe Trent,Dorothe Trent,W,widow(er),
-R227,1959,Inise Korngold,Inise Korngold,W,widow(er),
-R227,1959,George W. Korngold,George W. Korngold,C,child,
-R227,1959,& Ernst W. Korngold,& Ernst W. Korngold,C,child,
 R22882,1947,Rudolf Friml,Rudolf Friml,A,author,m
 R22882,1947,Otto Harbach,Otto Harbach,A,author,
 R22882,1947,Mrs. David Baldwin,Mrs. David Baldwin,W,widow(er),B. Dudley
-R461,1951,Adolf Fuchs,Adolf Fuchs,Wr,widow(er),
 R820,1948,Lucien Garban,Lucien Garban,A,author,transcription
 R1448,1955,"Francis, Day & Hunter, Ltd.","Francis, Day & Hunter, Ltd.",PWH,proprietor of a work made for hire,F. E. Barry
 R1506,1955,%224. Edyth Thompson,%224. Edyth Thompson & | Helen T. Seibel,C,child,J. W. Thompson
@@ -27,7 +16,6 @@ R2143,1947,Clare Esther Dodge,Clare Esther Dodge,C,child,
 R2236,1947,"Bourne, inc.","Bourne, inc.",PWH,proprietor of a work made for hire,G. Clarke
 R2236,1947,Vincent Speciale,Vincent Speciale,A,author,m
 R2450,1959,Sean O'Casey,Sean O'Casey,A,author,
-R02459,1963,Junta Hotel,Junta Hotel,P,proprietor,
 R2603,1960,Harry Brook,Harry Brook,A,author,
 R2828,1951,Sam Fox Pub. Co.,Sam Fox Pub. Co.,PWH,proprietor of a work made for hire,
 R2901,1947,Frank E. Ward,Frank E. Ward,A,author,
@@ -5219,7 +5207,6 @@ R17060,1947,David McK. Williams,David McK. Williams,E,executor,
 R17061,1947,T. Frederick H. Candlyn,T. Frederick H. Candlyn,A,author,
 R17062,1947,Arthur B. Targett,Arthur B. Targett,A,author,
 R17063,1947,W. Frank Harling,W. Frank Harling,A,author,
-R017063,1963,"Brunch Coffee Co., Inc","Brunch Coffee Co., Inc",P,proprietor,
 R17064,1947,"Mark Andrews, jr.","Mark Andrews, jr.",C,child,
 R17065,1947,Lelah C. Lutkin,Lelah C. Lutkin,W,widow(er),
 R17066,1947,Nicola A. Montani,Nicola A. Montani,A,author,
@@ -5255,7 +5242,6 @@ R17083,1947,Cecilia Amy Stanley,Cecilia Amy Stanley,C,child,H. E. Pether
 R17084,1947,Louise Priscilla Castling,Louise Priscilla Castling,W,widow(er),
 R17084,1947,Alice Eleanor Hobbs,Alice Eleanor Hobbs,C,child,H. E. Pether
 R17084,1947,Cecilia Amy Stanley,Cecilia Amy Stanley,C,child,H. E. Pether
-R017084,1963,Standard Blanchery & Print. Co.,Standard Blanchery & Print. Co.,P,proprietor,
 R17085,1947,Ralph Stanley,Ralph Stanley,A,author,
 R17086,1947,Alfred Bryan,Alfred Bryan,A,author,
 R17086,1947,George W. Meyer,George W. Meyer,A,author,
@@ -5852,7 +5838,6 @@ R17580,1947,Charlotte H. Seaman,Charlotte H. Seaman,C,child,
 R17580,1947,"Catskill, N. Y., George F. Hamer","Catskill, N. Y., George F. Hamer",C,child,
 R17580,1947,"Mercersburg, Pa., Helen H. Colson","Mercersburg, Pa., Helen H. Colson",C,child,
 R17580,1947,"Morgantown, W. Va. & Elisabeth H. Coulson","Morgantown, W. Va. & Elisabeth H. Coulson",C,child,
-R017580,1963,Porsche,Porsche,P,proprietor,
 R17581,1947,Roy Crowningshield,Roy Crowningshield,NK,next of kin,
 R17582,1947,Roy Crowningshield,Roy Crowningshield,NK,next of kin,
 R17583,1947,Oliver Ditson co.,Oliver Ditson co.,PWH,proprietor of a work made for hire,R. Hilton

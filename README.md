@@ -63,7 +63,7 @@ the Copyright Office to search its records (see Copyright Office Circular 22,
 
 | | |
 |---|---|
-| Renewals | 663,227 distinct renewal numbers: 496,641 transcribed here or from Gutenberg, 129,272 book renewals from Stanford, 37,295 contributions to periodicals and other Part 1 renewals from NYPL |
+| Renewals | 663,215 distinct renewal numbers: 496,629 transcribed here or from Gutenberg, 129,272 book renewals from Stanford, 37,295 contributions to periodicals and other Part 1 renewals from NYPL |
 | Fully parsed (transcribed here) | 477,227 (96.1%): renewal date, registration number, copyright date and claimant all present |
 | Partly parsed | 17,651 |
 | Number only | 1,374 (the renewal number is known but its entry text is not) |
@@ -118,7 +118,6 @@ to the page image:
 |---|---|---|
 | Incomplete parse (a field could not be read) | 17,534 | high |
 | OCR readings that still disagree | 1,329 | high |
-| Suspect renewal number | 13 | high |
 | Fields filled by a local language model (checked, but not seen by a person) | 7,563 | medium |
 | Dates outside the 28-year pattern (often genuine) | 5,118 | medium |
 | Our reading and Stanford's differ, and NYPL's data did not settle it | 2,467 | medium |
