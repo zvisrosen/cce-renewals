@@ -41,6 +41,37 @@ def find_image(folder, leaf):
     return None
 
 
+_pdfs = None
+
+
+def render_pdf_page(root, folder_name, leaf, dest):
+    """For Online Books volumes kept as PDFs: find <folder_name>.pdf anywhere under
+    root and render the page as a PNG (needs: pip install pymupdf)."""
+    global _pdfs
+    m = re.fullmatch(r"pdf p(\d+)", leaf)
+    if not m:
+        return False
+    if _pdfs is None:
+        _pdfs = {}
+        for d, _, fs in os.walk(root):
+            for f in fs:
+                if f.lower().endswith(".pdf"):
+                    _pdfs.setdefault(os.path.splitext(f)[0].lower(), os.path.join(d, f))
+    path = _pdfs.get(folder_name.lower())
+    if not path:
+        return False
+    try:
+        import pymupdf as fitz
+    except ImportError:
+        sys.exit("A PDF volume needs PyMuPDF to render its pages: pip install pymupdf")
+    doc = fitz.open(path)
+    n = int(m.group(1))
+    if not 1 <= n <= doc.page_count:
+        return False
+    doc[n - 1].get_pixmap(dpi=300).save(dest)
+    return True
+
+
 def shift(leaf, d):
     m = re.fullmatch(r"n(\d+)", leaf)
     if m:
@@ -74,6 +105,8 @@ def main():
                 tag += f"_({'+' if d > 0 else ''}{d})"
             if src:
                 shutil.copy2(src, os.path.join(out, tag + os.path.splitext(src)[1]))
+                found += 1
+            elif render_pdf_page(a.input, r["image_folder"], leaf, os.path.join(out, tag + ".png")):
                 found += 1
             elif d == 0:
                 print(f"not found: {r['image_folder']} {r['scan_leaf']} (printed page {r['printed_page']})")

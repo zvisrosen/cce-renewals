@@ -15,8 +15,8 @@ loc={}; shift={}
 byitem=collections.defaultdict(list)
 for r in rows:
   it=item_of(r)
-  if it: byitem[it].append(r)
-for it,v in byitem.items():
+  if it: byitem[(it,r['source'])].append(r)
+for (it,src),v in byitem.items():
   p=os.path.join(IA, f'{it}.json.gz')
   if not os.path.exists(p): continue
   pages=json.load(gzip.open(p))['pages']
@@ -29,7 +29,7 @@ for it,v in byitem.items():
     w=where.get(r['renewal_key'][1:]); m=re.search(r'/page/n(\d+)',r['link'])
     if w and len(w)==1 and m: d[int(m.group(1))-next(iter(w))]+=1
   if not d: continue
-  s=d.most_common(1)[0][0]; shift[it]=s
+  s=d.most_common(1)[0][0]; shift[(it,src)]=s
   for r in v:
     w=where.get(r['renewal_key'][1:])
     if w and len(w)==1: loc[r['renewal_key']]=next(iter(w))+s
