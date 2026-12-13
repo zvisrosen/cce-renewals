@@ -153,6 +153,18 @@ Disagreements are listed in `rechecks.csv`. After batch 1 (100 pages): 2,419
 renewals took text from the page, 11 renewals that both readings give were
 added, and 4,537 renewals still have borrowed fields.
 
+Every reading we already had of those volumes (MinerU, PaddleOCR and the
+Internet Archive's OCR) was then pooled with the new ones (LightOn 4B on batch 1
+and on the 1974 and 1975 periodicals PDFs, GLM-OCR on batch 1) in
+`merge_multi_reads.py`. Each reading is parsed paragraph by paragraph as well as
+whole, which recovers entries the parser misses in running text (a range split
+over a line, "R33542-\n33543"). A field is taken when at least two model
+families give the same value and it passes the same checks; a registration the
+row already has is never replaced in this step, and a title only when two
+families agree and the new one does not start with the tail of the entry before.
+That checked or filled 2,548 more renewals; 1,989 still have borrowed fields,
+and `pages_borrowed.csv` now lists only their pages.
+
 The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not
 bad scans; some carry a title or section page but no renewals. Most are
