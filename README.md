@@ -63,7 +63,7 @@ the Copyright Office to search its records (see Copyright Office Circular 22,
 
 | | |
 |---|---|
-| Renewals | 663,037 distinct renewal numbers: 496,451 transcribed here or from Gutenberg, 129,272 book renewals from Stanford, 37,295 contributions to periodicals and other Part 1 renewals from NYPL |
+| Renewals | 663,048 distinct renewal numbers: 496,462 transcribed here or from Gutenberg, 129,272 book renewals from Stanford, 37,295 contributions to periodicals and other Part 1 renewals from NYPL |
 | Fully parsed (transcribed here) | 477,227 (96.1%): renewal date, registration number, copyright date and claimant all present |
 | Partly parsed | 17,651 |
 | Number only | 1,374 (the renewal number is known but its entry text is not) |
@@ -126,6 +126,8 @@ to the page image:
 | Stanford record with a suspect renewal number | 19 | medium |
 | Possible misread copy of a renewal that fits the numbering (titles differ, or a Stanford record) | 14 | medium |
 | Borrowed title disagrees with the Internet Archive's OCR of the entry | 33 | medium |
+| Two local readings of the page (LightOn 4B, GLM-OCR) disagree | 1,360 | medium |
+| From the local page readings only | 11 | low |
 | Read from the Internet Archive's OCR of a periodicals page: ordinary entry / issue-table line | 132 / 137 | medium / low |
 | A daily's issue numbers under a heading that is not a newspaper's | 26 | medium |
 | Periodical/series title or owner carried over from a heading above | 61,618 | low |

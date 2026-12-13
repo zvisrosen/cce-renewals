@@ -142,6 +142,17 @@ the row is flagged (33). The rest could not be checked this way: about 3,700
 numbers are missing or repeated in IA's OCR, and 1,700 come from volumes taken
 from other copies.
 
+The pages holding those renewals are listed in `data/pages_borrowed.csv`, in
+batches of 100, and are being read again with LightOn 4B and GLM-OCR on the
+page images (`merge_page_reads.py`). A blank field is filled when the two
+readings agree, or when only one candidate passes a check (a registration among
+registrations of the same class within a few days of its © date; a renewal
+date among the renewals numbered either side). A field the row already has is
+replaced only when both readings agree and the old value fails that check.
+Disagreements are listed in `rechecks.csv`. After batch 1 (100 pages): 2,419
+renewals took text from the page, 11 renewals that both readings give were
+added, and 4,537 renewals still have borrowed fields.
+
 The remaining pages with no entries in years whose count falls short of the
 printed total were checked by eye. They are blank in the scanned copies, not
 bad scans; some carry a title or section page but no renewals. Most are

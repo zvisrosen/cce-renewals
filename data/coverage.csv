@@ -82,7 +82,7 @@ year,class,reported,counted,difference,pct,note
 1961,film,1020,1020,0,100.0,
 1961,maps,21,20,-1,95.2,
 1961,music,9045,9117,72,100.8,
-1961,periodicals,2777,2667,-110,96.0,
+1961,periodicals,2777,2670,-107,96.1,
 1961,prints,78,78,0,100.0,
 1962,art,164,151,-13,92.1,
 1962,drama,851,833,-18,97.9,
@@ -180,7 +180,7 @@ year,class,reported,counted,difference,pct,note
 1975,film,1046,1141,95,109.1,
 1975,maps,517,510,-7,98.6,
 1975,music,11134,11064,-70,99.4,
-1975,periodicals,5318,5183,-135,97.5,
+1975,periodicals,5318,5188,-130,97.6,
 1975,prints,46,46,0,100.0,
 1976,art,415,415,0,100.0,
 1976,drama,802,821,19,102.4,
@@ -194,5 +194,5 @@ year,class,reported,counted,difference,pct,note
 1977,film,1354,1355,1,100.1,
 1977,maps,603,598,-5,99.2,
 1977,music,14127,14235,108,100.8,
-1977,periodicals,6211,8540,2329,137.5,more renewals than the reported total; check the printed figure
+1977,periodicals,6211,8542,2331,137.5,more renewals than the reported total; check the printed figure
 1977,prints,33,248,215,751.5,more renewals than the reported total; check the printed figure
