@@ -1,7 +1,7 @@
 {
-  "version": "1.1",
+  "version": "1.2",
   "date": "2026-12-13",
-  "notes": "Part 1 renewals (Stanford's books and NYPL's contributions to periodicals) now link to their page of the scanned catalog where NYPL's transcription gives it (163,016), otherwise to the renewals section of the half-year's volume (3,724), with a link to the Project Gutenberg transcription. 3,256 of these move to the catalog half-year NYPL places them in. New columns link_scope and transcription_link.",
+  "notes": "38 more Part 1 renewals with no date are placed in their half-year from the renewal numbering and linked to that volume's renewals section. Two remain unlinked: R182615 and R25.",
   "renewals": 663048,
   "first_year": "1947",
   "last_year": "1977",
@@ -23,7 +23,6 @@
     "lectures": 257
   },
   "by_catalog_year": {
-    "1910": 1,
     "1930": 1,
     "1947": 12044,
     "1948": 15168,
@@ -42,12 +41,12 @@
     "1961": 19154,
     "1962": 19142,
     "1963": 21279,
-    "1964": 23003,
-    "1965": 23837,
+    "1964": 23004,
+    "1965": 23836,
     "1966": 24090,
-    "1967": 24223,
-    "1968": 26123,
-    "1969": 23385,
+    "1967": 24224,
+    "1968": 26124,
+    "1969": 23384,
     "1970": 22183,
     "1971": 22571,
     "1972": 21559,
@@ -61,6 +60,12 @@
   "with_borrowed_fields": 499,
   "rechecks": 105634,
   "previous": [
+    {
+      "version": "1.1",
+      "date": "2026-12-13",
+      "notes": "Part 1 renewals (Stanford's books and NYPL's contributions to periodicals) now link to their page of the scanned catalog where NYPL's transcription gives it (163,016), otherwise to the renewals section of the half-year's volume (3,724), with a link to the Project Gutenberg transcription. 3,256 of these move to the catalog half-year NYPL places them in. New columns link_scope and transcription_link.",
+      "renewals": 663048
+    },
     {
       "version": "1.0",
       "date": "2026-12-13",

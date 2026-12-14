@@ -2,6 +2,12 @@
 
 Each release is stamped in `data/release.json`, which the IP Mall site reads on import.
 
+## 1.2 (2026-12-13)
+
+38 more Part 1 renewals with no date are placed in their half-year from the renewal numbering and linked to that volume's renewals section. Two remain unlinked: R182615 and R25.
+
+663,048 renewals, catalog years 1947–1977.
+
 ## 1.1 (2026-12-13)
 
 Part 1 renewals (Stanford's books and NYPL's contributions to periodicals) now link to their page of the scanned catalog where NYPL's transcription gives it (163,016), otherwise to the renewals section of the half-year's volume (3,724), with a link to the Project Gutenberg transcription. 3,256 of these move to the catalog half-year NYPL places them in. New columns link_scope and transcription_link.
