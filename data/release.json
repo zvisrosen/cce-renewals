@@ -1,19 +1,19 @@
 {
-  "version": "1.2",
+  "version": "1.3",
   "date": "2026-12-13",
-  "notes": "38 more Part 1 renewals with no date are placed in their half-year from the renewal numbering and linked to that volume's renewals section. Two remain unlinked: R182615 and R25.",
-  "renewals": 663048,
+  "notes": "Last two unlinked Part 1 renewals settled by hand: R182615 (Burnet, Platonism) dated and linked to 1957 Jan-Jun p. 696; Stanford's R25 dropped as a garbled copy of R256538. Every renewal now links to a page or volume.",
+  "renewals": 663047,
   "first_year": "1947",
   "last_year": "1977",
   "by_source": {
-    "Stanford": 129485,
     "transcribed": 496268,
-    "NYPL": 37295
+    "NYPL": 37295,
+    "Stanford": 129484
   },
   "by_class": {
     "music": 305156,
     "periodicals": 141385,
-    "books": 140375,
+    "books": 140374,
     "film": 28530,
     "drama": 22587,
     "maps": 10869,
@@ -23,7 +23,6 @@
     "lectures": 257
   },
   "by_catalog_year": {
-    "1930": 1,
     "1947": 12044,
     "1948": 15168,
     "1949": 15086,
@@ -60,6 +59,12 @@
   "with_borrowed_fields": 499,
   "rechecks": 105634,
   "previous": [
+    {
+      "version": "1.2",
+      "date": "2026-12-13",
+      "notes": "38 more Part 1 renewals with no date are placed in their half-year from the renewal numbering and linked to that volume's renewals section. Two remain unlinked: R182615 and R25.",
+      "renewals": 663048
+    },
     {
       "version": "1.1",
       "date": "2026-12-13",

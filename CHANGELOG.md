@@ -2,6 +2,12 @@
 
 Each release is stamped in `data/release.json`, which the IP Mall site reads on import.
 
+## 1.3 (2026-12-13)
+
+Last two unlinked Part 1 renewals settled by hand: R182615 (Burnet, Platonism) dated and linked to 1957 Jan-Jun p. 696; Stanford's R25 dropped as a garbled copy of R256538. Every renewal now links to a page or volume.
+
+663,047 renewals, catalog years 1947–1977.
+
 ## 1.2 (2026-12-13)
 
 38 more Part 1 renewals with no date are placed in their half-year from the renewal numbering and linked to that volume's renewals section. Two remain unlinked: R182615 and R25.
