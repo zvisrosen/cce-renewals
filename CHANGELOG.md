@@ -2,6 +2,12 @@
 
 Each release is stamped in `data/release.json`, which the IP Mall site reads on import.
 
+## 1.1 (2026-12-13)
+
+Part 1 renewals (Stanford's books and NYPL's contributions to periodicals) now link to their page of the scanned catalog where NYPL's transcription gives it (163,016), otherwise to the renewals section of the half-year's volume (3,724), with a link to the Project Gutenberg transcription. 3,256 of these move to the catalog half-year NYPL places them in. New columns link_scope and transcription_link.
+
+663,048 renewals, catalog years 1947–1977.
+
 ## 1.0 (2026-12-13)
 
 First public release, for the IP Mall site: renewals printed in the Catalog of Copyright Entries, Third Series, 1947–1977, for all classes, with book renewals from the Stanford Copyright Renewal Database and contributions to periodicals from NYPL.

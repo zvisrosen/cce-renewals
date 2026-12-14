@@ -27,7 +27,9 @@ One row per renewal number, in the file for the catalog year it was printed in.
 | `catalog_year`, `catalog_half` | The catalog issue: year and `JanJun`, `JulDec`, `Year`, or a 1978 quarter. |
 | `source` | The scanned volume (see `data/sources.csv`), `Stanford Copyright Renewal Database` for book renewals merged from Stanford's file, `NYPL cce-renewals` for Part 1 renewals (mostly contributions to periodicals) from NYPL's parse of the Gutenberg transcriptions, or `Project Gutenberg ebook N` for the few renewals found only in a Gutenberg transcription. |
 | `printed_page` | Page number printed on the catalog page, where it could be read. |
-| `link` | Link to the page image (Internet Archive, HathiTrust or the Online Books Page PDF). |
+| `link` | Link to the page image (Internet Archive, HathiTrust, Google Books or the Online Books Page PDF). Part 1 renewals (Stanford's books, NYPL's contributions to periodicals) link to their printed page where NYPL's transcription gives it, otherwise to the start of the renewals section of the half-year's volume. |
+| `link_scope` | `page` if `link` opens the entry's own page; `section` if it opens only the start of the volume's renewals section. |
+| `transcription_link` | For Part 1 renewals: the Project Gutenberg transcription of that half-year's renewals (none for 1975, which the Online Books Page does not link). |
 | `entry_id` | The entry in `data/entries/` the renewal was parsed from. |
 | `parse` | `full` (renewal date, registration number, © date and claimant all found; periodical issues and maps may lack a claimant), `partial`, `number only`, `cross-reference`, `see also`. |
 | `date_check` | Set when the renewal date is outside the catalog year or the © date is not about 28 years before the renewal. Often genuine (late listings, works first registered unpublished). |
