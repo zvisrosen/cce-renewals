@@ -2,6 +2,12 @@
 
 Each release is stamped in `data/release.json`, which the IP Mall site reads on import.
 
+## 2.0 (2026-12-13)
+
+Adds the U.S. Copyright Office's renewal records from 1978 on (908,596 records, from its January 2026 bulk data), so one search covers renewals from 1947 to the present. New directories data/co_renewals and data/co_claimants and a new column co_control_no.
+
+1,571,643 renewals, catalog years 1947–2018.
+
 ## 1.3 (2026-12-13)
 
 Last two unlinked Part 1 renewals settled by hand: R182615 (Burnet, Platonism) dated and linked to 1957 Jan-Jun p. 696; Stanford's R25 dropped as a garbled copy of R256538. Every renewal now links to a page or volume.

@@ -27,10 +27,15 @@ Project Gutenberg's proofread transcriptions (ebooks 54152, 54299 and 70611).
 For the 9,820 renewals in both, the Gutenberg reading of the numbers, dates,
 title and claimants is used, and the notes column says so.
 
-Renewals from 1978 on are in the Copyright Office's own online records. The
-[linking guide](docs/linking-copyright-office-data.md) explains how to join this
-data to them, and `tools/cce_co_renewals.py` converts the Office's bulk renewal
-file into the same keys.
+Renewals from 1978 on are in `data/co_renewals/` (one file per renewal year) and
+`data/co_claimants/`: the U.S. Copyright Office's own renewal records, from its
+[bulk data](https://www.copyright.gov/economic-research/usco-datasets/) (MARC and
+tabular exports of January 2026), joined and parsed into the same columns with
+`tools/cce_co_merge_tabular.py`, `tools/cce_co_renewals.py` and
+`tools/co_to_repo.py`. They are the Office's records as it publishes them, errors
+included; the Office says its bulk data should not be relied on for legal
+matters, and its Copyright Public Records System is the authority. The
+[linking guide](docs/linking-copyright-office-data.md) explains how the two halves join.
 
 ## Disclaimer
 

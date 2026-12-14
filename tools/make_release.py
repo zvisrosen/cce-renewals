@@ -29,20 +29,23 @@ def main():
         raise SystemExit(f"version {a.version} is not newer than the current release {old['version']}")
     by_class, by_year, by_source = collections.Counter(), collections.Counter(), collections.Counter()
     total = borrowed = 0; rdates = []
-    for f in sorted(glob.glob(str(D / "renewals" / "*.csv"))):
+    for f in sorted(glob.glob(str(D / "renewals" / "*.csv")) + glob.glob(str(D / "co_renewals" / "*.csv"))):
         for r in csv.DictReader(open(f, encoding="utf-8")):
             total += 1
             by_class[r["class"].split(" ")[0]] += 1
             by_year[r["catalog_year"]] += 1
             src = r["source"]
-            by_source["Stanford" if src.startswith("Stanford") else "NYPL" if src.startswith("NYPL") else "transcribed"] += 1
+            by_source["Stanford" if src.startswith("Stanford") else "NYPL" if src.startswith("NYPL")
+                      else "Copyright Office" if src.startswith("U.S. Copyright Office") else "transcribed"] += 1
             borrowed += "not its entry text" in r["notes"]
-            if re.fullmatch(r"\d{4}-\d\d-\d\d", r["renewal_date"]) and "1940" < r["renewal_date"] < "1979":
+            if re.fullmatch(r"\d{4}-\d\d-\d\d", r["renewal_date"]):
                 rdates.append(r["renewal_date"])
     rechecks = sum(1 for _ in csv.DictReader(open(D / "rechecks.csv", encoding="utf-8")))
-    years = sorted(y for y, n in by_year.items() if n >= 100)
+    years = sorted(y for y, n in by_year.items() if n >= 100 and y.isdigit())
+    cat_years = [y for y in years if y <= "1977"]
     rel = {"version": a.version, "date": a.date, "notes": a.notes,
            "renewals": total, "first_year": years[0], "last_year": years[-1],
+           "catalog_first_year": cat_years[0], "catalog_last_year": cat_years[-1],
            "by_source": dict(by_source), "by_class": dict(by_class.most_common()),
            "by_catalog_year": dict(sorted(by_year.items())),
            "with_borrowed_fields": borrowed, "rechecks": rechecks,

@@ -29,6 +29,7 @@ One row per renewal number, in the file for the catalog year it was printed in.
 | `printed_page` | Page number printed on the catalog page, where it could be read. |
 | `link` | Link to the page image (Internet Archive, HathiTrust, Google Books or the Online Books Page PDF). Part 1 renewals (Stanford's books, NYPL's contributions to periodicals) link to their printed page where NYPL's transcription gives it, otherwise to the start of the renewals section of the half-year's volume. |
 | `link_scope` | `page` if `link` opens the entry's own page; `section` if it opens only the start of the volume's renewals section. |
+| `co_control_no` | In `data/co_renewals/` only: the record's number in the Copyright Office's system, used to link to its record. |
 | `transcription_link` | For Part 1 renewals: the Project Gutenberg transcription of that half-year's renewals (none for 1975, which the Online Books Page does not link). |
 | `entry_id` | The entry in `data/entries/` the renewal was parsed from. |
 | `parse` | `full` (renewal date, registration number, © date and claimant all found; periodical issues and maps may lack a claimant), `partial`, `number only`, `cross-reference`, `see also`. |
@@ -96,3 +97,8 @@ Every catalog volume used: year, half, class and catalog part, the Internet
 Archive item or other source, the page where the renewal section starts, and
 links to the full volume, the Online Books Page excerpt and the Project
 Gutenberg transcription where one exists.
+
+
+## Copyright Office records (data/co_renewals)
+
+Same columns. `renewal_key` is the RE number without leading zeros (RE0000371972 → RE371972); `catalog_year` is the renewal year; `catalog_volume` is "Copyright Office records"; `source` is "U.S. Copyright Office bulk data"; `link` is empty (the site builds the link from `co_control_no`). `notes` carries the variant title, new matter, transfer statement and notes from the Office's record.
